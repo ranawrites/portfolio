@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rana Elhawary — Content &amp; Communications Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--crimson:#8B0000;--crimson-mid:#A01020;--crimson-lt:#C8102E;--pink:#E8185A;--orange:#FF5722;--cream:#FDF6EC;--cream-dark:#F0E8D8;--ink:#1A0A08;--ink-mid:#3D1C14;--warm-gray:#8C7B74;--serif:'Roboto Serif',Georgia,serif;--sans:'Poppins',sans-serif}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);font-size:15px;line-height:1.7}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+.cover{background:var(--crimson);min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:60px;position:relative;overflow:hidden}
+.cover::before{content:'';position:absolute;top:-80px;right:-80px;width:420px;height:420px;border-radius:50%;background:var(--crimson-mid);opacity:.5}
+.cover::after{content:'';position:absolute;bottom:80px;left:40px;width:220px;height:4px;background:var(--orange);transform:rotate(-2deg)}
+.cover-tag{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:24px;position:relative;z-index:2}
+.cover-name{font-family:var(--serif);font-size:clamp(52px,8vw,96px);font-weight:900;color:var(--cream);line-height:.95;letter-spacing:-2px;position:relative;z-index:2;margin-bottom:32px}
+.cover-name span{color:var(--pink);display:block}
+.cover-role{font-size:18px;font-weight:300;color:rgba(253,246,236,.75);letter-spacing:.05em;position:relative;z-index:2;margin-bottom:48px;max-width:560px}
+.cover-links{display:flex;gap:32px;flex-wrap:wrap;position:relative;z-index:2}
+.cover-link{font-size:13px;font-weight:500;color:var(--cream);border-bottom:1px solid rgba(253,246,236,.3);padding-bottom:2px}
+.cover-link:hover{border-color:var(--pink);text-decoration:none}
+.cover-pill{display:inline-block;background:var(--pink);color:var(--cream);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:6px 16px;border-radius:99px;margin-bottom:40px;position:relative;z-index:2}
+.wrap{max-width:1100px;margin:0 auto;padding:80px 60px}
+.bg-ink{background:var(--ink)}.bg-inkm{background:var(--ink-mid)}.bg-cream{background:var(--cream)}
+.sec-num{font-size:11px;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--pink);margin-bottom:8px;display:block}
+.bg-ink .sec-num,.bg-inkm .sec-num{color:var(--orange)}
+.sec-title{font-family:var(--serif);font-size:clamp(32px,4vw,52px);font-weight:900;line-height:1.05;letter-spacing:-1px;color:var(--ink);margin-bottom:12px}
+.bg-ink .sec-title,.bg-inkm .sec-title{color:var(--cream)}
+.sec-sub{font-size:15px;font-weight:300;color:var(--warm-gray);max-width:640px;margin-bottom:44px;line-height:1.7}
+.bg-ink .sec-sub,.bg-inkm .sec-sub{color:rgba(253,246,236,.6)}
+.slash{width:56px;height:4px;background:var(--orange);transform:rotate(-2deg);margin-bottom:36px}
+.page-break{height:1px;background:linear-gradient(to right,transparent,var(--orange),transparent)}
+.about-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.about-item{border-left:3px solid var(--pink);padding-left:16px}
+.about-item-label{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);margin-bottom:5px}
+.about-item-text{font-size:13px;color:rgba(253,246,236,.7);line-height:1.55}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;margin-bottom:32px}
+.acard{background:var(--cream-dark);border-left:4px solid var(--pink);padding:22px}
+.acard-tag{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--crimson-lt);margin-bottom:8px;display:block}
+.acard-title{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink);line-height:1.35;margin-bottom:8px}
+.acard-desc{font-size:13px;color:var(--warm-gray);line-height:1.6}
+.acard-link{display:inline-block;margin-top:12px;font-size:12px;font-weight:600;color:var(--crimson-lt);letter-spacing:.04em}
+.byline-box{background:var(--cream-dark);padding:20px 24px;border-left:4px solid var(--crimson-lt)}
+.byline-box-label{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--crimson-lt);margin-bottom:6px}
+.byline-box-text{font-size:14px;color:var(--ink-mid);margin-bottom:8px}
+.byline-box-link{font-size:13px;font-weight:600;color:var(--crimson-lt)}
+.grid-4{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin-bottom:40px}
+.rcard{background:var(--crimson);padding:26px 22px;position:relative;overflow:hidden}
+.rcard::after{content:'';position:absolute;bottom:-20px;right:-20px;width:80px;height:80px;border-radius:50%;background:rgba(255,255,255,.07)}
+.rcard-type{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:10px;display:block}
+.rcard-title{font-family:var(--serif);font-size:17px;font-weight:700;color:var(--cream);line-height:1.3;margin-bottom:10px}
+.rcard-role{font-size:12px;color:rgba(253,246,236,.6);line-height:1.55;margin-bottom:16px}
+.rcard-link{font-size:12px;font-weight:600;color:var(--pink);letter-spacing:.06em;text-transform:uppercase}
+.media-row{background:rgba(255,255,255,.06);border:1px solid rgba(253,246,236,.12);padding:20px 24px}
+.media-label{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);margin-bottom:10px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{font-size:13px;color:var(--cream);background:rgba(255,255,255,.09);padding:6px 14px;border-radius:99px}
+.grid-forbes{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;margin-bottom:20px}
+.fcard{background:var(--cream-dark);border-top:3px solid var(--orange);padding:22px 20px}
+.fcard-date{font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--warm-gray);margin-bottom:10px}
+.fcard-title{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--ink);line-height:1.35;margin-bottom:8px}
+.fcard-desc{font-size:12px;color:var(--warm-gray);line-height:1.6;margin-bottom:14px}
+.fcard-link{font-size:12px;font-weight:600;color:var(--crimson-lt)}
+.exec-box{background:var(--crimson);padding:22px 24px}
+.exec-box-label{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:6px}
+.exec-box-text{font-size:14px;color:var(--cream);line-height:1.6}
+.grid-social{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-bottom:32px}
+.scard{background:var(--ink);border:1px solid rgba(255,255,255,.1);padding:22px}
+.scard-pill{display:inline-block;background:var(--pink);color:var(--cream);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:99px;margin-bottom:12px}
+.scard-caption{font-size:13px;color:rgba(253,246,236,.8);line-height:1.65;margin-bottom:14px;font-style:italic;border-left:2px solid var(--orange);padding-left:12px}
+.scard-context{font-size:12px;color:rgba(253,246,236,.42);line-height:1.5;margin-bottom:12px}
+.scard-link{font-size:12px;font-weight:600;color:var(--orange)}
+.stat-row{display:flex;gap:40px;flex-wrap:wrap;padding:30px 36px;background:var(--crimson);margin-bottom:40px}
+.stat-item{flex:1;min-width:130px}
+.stat-num{font-family:var(--serif);font-size:42px;font-weight:900;color:var(--cream);line-height:1;margin-bottom:5px}
+.stat-num span{color:var(--pink)}
+.stat-label{font-size:11px;font-weight:500;color:rgba(253,246,236,.55);text-transform:uppercase;letter-spacing:.12em}
+.amp-box{background:rgba(255,255,255,.05);border:1px solid rgba(253,246,236,.1);padding:22px 24px}
+.amp-label{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:10px}
+.amp-text{font-size:14px;color:rgba(253,246,236,.75);line-height:1.65}
+.grid-ops{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-bottom:40px}
+.ocard{background:var(--cream-dark);border-top:4px solid var(--pink);padding:26px 22px}
+.ocard-num{font-family:var(--serif);font-size:28px;font-weight:900;color:var(--pink);margin-bottom:12px;line-height:1}
+.ocard-title{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink);margin-bottom:8px}
+.ocard-desc{font-size:13px;color:var(--warm-gray);line-height:1.6}
+.grid-itw{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-bottom:40px}
+.icard{background:var(--cream-dark);border-top:4px solid var(--crimson-lt);padding:22px}
+.icard-tag{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:8px;display:block}
+.icard-title{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink);margin-bottom:8px;line-height:1.35}
+.icard-desc{font-size:13px;color:var(--warm-gray);line-height:1.6;margin-bottom:12px}
+.icard-result{display:inline-block;background:var(--crimson);color:var(--cream);font-size:10px;font-weight:600;padding:3px 10px;border-radius:99px;margin:2px 2px 0 0}
+.icard-link{display:block;margin-top:12px;font-size:12px;font-weight:600;color:var(--crimson-lt)}
+.placeholder{font-size:12px;color:var(--warm-gray);font-style:italic;margin-top:8px;display:block}
+.skill-group{margin-bottom:28px}
+.skill-label{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--crimson-lt);margin-bottom:12px}
+.skill-pills{display:flex;flex-wrap:wrap;gap:9px}
+.sk{background:var(--crimson);color:var(--cream);font-size:12px;font-weight:500;padding:6px 15px;border-radius:99px}
+.sk-o{background:transparent;border:1px solid var(--orange);color:var(--orange)}
+.footer{background:var(--ink);padding:60px;text-align:center}
+.footer-name{font-family:var(--serif);font-size:36px;font-weight:900;color:var(--cream);margin-bottom:8px}
+.footer-sub{font-size:14px;color:var(--warm-gray);margin-bottom:32px}
+.footer-links{display:flex;gap:32px;justify-content:center;flex-wrap:wrap}
+.footer-link{font-size:13px;font-weight:500;color:var(--orange);border-bottom:1px solid transparent}
+.footer-link:hover{border-color:var(--orange);text-decoration:none}
+@media(max-width:680px){.cover,.wrap{padding:40px 24px}.cover-name{font-size:48px}.stat-row{gap:20px;padding:22px}}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <span class="cover-tag">Content &amp; Communications Portfolio</span>
+  <div class="cover-name">Rana<span>Elhawary</span></div>
+  <p class="cover-role">Content &amp; Communications Lead · 7 years in B2B technology · Cairo, Egypt · Open to remote</p>
+  <span class="cover-pill">20+ Authored Articles · 4 Forbes Columns · 2 Industry Reports</span>
+  <div class="cover-links">
+    <a href="mailto:rana.elhawary@gmail.com" class="cover-link">rana.elhawary@gmail.com</a>
+    <a href="https://www.linkedin.com/in/ranaelhawary" class="cover-link" target="_blank">LinkedIn</a>
+    <a href="https://www.luciq.ai/author/rana-elhawary" class="cover-link" target="_blank">Luciq Byline Page</a>
+  </div>
+</div>
+
+<div class="bg-ink"><div class="wrap">
+  <span class="sec-num">About</span>
+  <h1 class="sec-title">Strategy meets<br>execution.</h1>
+  <p class="sec-sub">I build content programmes that hold together at every level, from the keyword strategy that gets a piece found, to the sentence that makes a reader stop scrolling. Currently at Luciq, I own the editorial quality bar for everything the company publishes, write industry research reports that earn AP News and Forbes pickup, manage a CEO Forbes Technology Council column, and run a full organic social operation. Before that, I led content marketing for enterprise AI solutions at ITWorx across 2.5 years.</p>
+  <div class="about-grid">
+    <div class="about-item"><div class="about-item-label">Content Strategy</div><div class="about-item-text">Editorial leadership, content cluster architecture, SEO/AEO/GEO, keyword strategy</div></div>
+    <div class="about-item"><div class="about-item-label">Long-Form Writing</div><div class="about-item-text">Research reports, ebooks, case studies, blog articles, webinar content</div></div>
+    <div class="about-item"><div class="about-item-label">Thought Leadership</div><div class="about-item-text">Forbes Technology Council programme, executive LinkedIn content, voice strategy</div></div>
+    <div class="about-item"><div class="about-item-label">Social &amp; Distribution</div><div class="about-item-text">Full organic social operation, LinkedIn/X, 9.8% avg engagement rate, employee amplification</div></div>
+    <div class="about-item"><div class="about-item-label">Content Operations</div><div class="about-item-text">GTM enablement, sales kits, AI workflow architecture, editorial systems</div></div>
+    <div class="about-item"><div class="about-item-label">PR &amp; Earned Media</div><div class="about-item-text">AP News, Forbes, Business Wire, APM Digest, AppGoblin</div></div>
+  </div>
+</div></div>
+
+<div class="page-break"></div>
+
+<div class="bg-cream"><div class="wrap">
+  <span class="sec-num">01 — Luciq · 2025–Present</span>
+  <h2 class="sec-title">Content Strategy<br>&amp; Editorial Leadership</h2>
+  <div class="slash"></div>
+  <p class="sec-sub">I own the full editorial operation at Luciq, from quarterly content cluster planning and keyword strategy through to final quality sign-off on everything that ships. Nothing gets published without passing through my editorial review.</p>
+  <div class="grid-3">
+    <div class="acard"><span class="acard-tag">Hub Article · TOFU</span><div class="acard-title">Mobile App Release Management: Everything That Matters Happens After You Hit Publish</div><div class="acard-desc">Hub of a 5-piece content cluster targeting "mobile app release management" (KD 3, 6,200 global volume). Ties rollout automation, feature flag monitoring, crash prioritisation, and SDK setup into one authoritative entry point.</div><a href="https://www.luciq.ai/blog/mobile-app-release-management" class="acard-link" target="_blank">Read article</a></div>
+    <div class="acard"><span class="acard-tag">Spoke Article · MOFU</span><div class="acard-title">Mobile App Crash Prioritization: Stop Fixing the Loudest Crash First</div><div class="acard-desc">Challenges the default practice of fixing highest-volume crashes first. Introduces business-impact prioritisation using frustration-free session score. Targets alert fatigue in mobile engineering teams.</div><a href="https://www.luciq.ai/blog/mobile-app-crash-prioritization" class="acard-link" target="_blank">Read article</a></div>
+    <div class="acard"><span class="acard-tag">TOFU · Cross-Platform</span><div class="acard-title">The Hidden Cost of Cross-Platform Mobile Development Nobody Talks About</div><div class="acard-desc">Challenges the belief that cross-platform frameworks save net engineering time by exposing the observability and debugging costs that offset development gains.</div><a href="https://www.luciq.ai/blog/cross-platform-mobile-development" class="acard-link" target="_blank">Read article</a></div>
+    <div class="acard"><span class="acard-tag">MOFU · Feature Flags</span><div class="acard-title">Mobile Feature Flag Impact Monitoring: The Missing Half of Your Strategy</div><div class="acard-desc">Challenges the assumption that knowing a flag is on equals a safe dark launch. Introduces per-flag crash-free session monitoring and telemetry fusion as part of a coordinated release confidence cluster.</div><a href="https://www.luciq.ai/blog/mobile-feature-flag-impact-monitoring" class="acard-link" target="_blank">Read article</a></div>
+    <div class="acard"><span class="acard-tag">Market Validation</span><div class="acard-title">Mobile Observability: The Market Chose Luciq</div><div class="acard-desc">TOFU authority piece anchored in AppGoblin's Q1 2026 independent data. Luciq's +500% QoQ SDK growth, ranked #1 fastest-growing Business Tool on Google Play, confirmed in 80 production apps.</div><a href="https://www.luciq.ai/blog/mobile-observability-luciq" class="acard-link" target="_blank">Read article</a></div>
+    <div class="acard"><span class="acard-tag">TOFU · Agentic AI</span><div class="acard-title">Agentic AI Workflows: Mobile Reliability and Business Impact</div><div class="acard-desc">Top-of-funnel cluster entry point. Reframes agentic workflows from a feature discussion into an operating risk and business impact narrative. Feeds qualified readers toward the ebook without requiring prior context.</div><a href="https://www.luciq.ai/blog/agentic-ai-workflows-mobile-engineering" class="acard-link" target="_blank">Read article</a></div>
+  </div>
+  <div class="byline-box">
+    <div class="byline-box-label">Full Authored Byline Page</div>
+    <div class="byline-box-text">20+ published articles covering crash analytics, CI/CD for mobile, cross-platform development, user journey ROI, automated rollouts, SDK setup, and agentic AI, all optimised for SEO, AEO, and GEO.</div>
+    <a href="https://www.luciq.ai/author/rana-elhawary" class="byline-box-link" target="_blank">luciq.ai/author/rana-elhawary</a>
+  </div>
+</div></div>
+
+<div class="page-break"></div>
+
+<div class="bg-ink"><div class="wrap">
+  <span class="sec-num">02 — Luciq · SEO, AEO &amp; GEO Results</span>
+  <h2 class="sec-title">Category creation<br>in search.</h2>
+  <div class="slash"></div>
+  <p class="sec-sub">Luciq rebranded from Instabug to become the world's first agentic mobile observability platform at the end of September 2025. These results are from October 2025, one month post-relaunch. They show what happens when content strategy, SEO architecture, AEO, and GEO work together from day one of a category launch.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin-bottom:32px">
+    <div style="background:var(--crimson);padding:26px 22px;position:relative;overflow:hidden"><div style="position:absolute;top:-16px;right:-16px;width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.07)"></div><div style="font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:12px">Organic Growth</div><div style="font-family:var(--serif);font-size:48px;font-weight:900;color:var(--cream);line-height:1;margin-bottom:8px">30<span style="color:var(--pink)">%</span></div><div style="font-size:13px;color:rgba(253,246,236,.7);line-height:1.55">Week-over-week growth in Google organic clicks to luciq.ai post-migration, already halfway to matching Instabug's average weekly click volume.</div></div>
+    <div style="background:var(--crimson);padding:26px 22px;position:relative;overflow:hidden"><div style="position:absolute;top:-16px;right:-16px;width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.07)"></div><div style="font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:12px">Category Keyword</div><div style="font-family:var(--serif);font-size:48px;font-weight:900;color:var(--cream);line-height:1;margin-bottom:8px">#4<span style="color:var(--pink);font-size:28px"> Google</span></div><div style="font-size:13px;color:rgba(253,246,236,.7);line-height:1.55">Luciq ranks #4 for "mobile observability" within one month of launch, against established competitors including Embrace and Dynatrace.</div></div>
+    <div style="background:var(--crimson);padding:26px 22px;position:relative;overflow:hidden"><div style="position:absolute;top:-16px;right:-16px;width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.07)"></div><div style="font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:12px">Schema Stars</div><div style="font-family:var(--serif);font-size:48px;font-weight:900;color:var(--cream);line-height:1;margin-bottom:8px">5.0<span style="color:var(--pink)">&#9733;</span></div><div style="font-size:13px;color:rgba(253,246,236,.7);line-height:1.55">Schema markup implementation surfaced 5-star review stars in Google results for "agentic mobile observability", improving credibility and CTR.</div></div>
+    <div style="background:var(--crimson);padding:26px 22px;position:relative;overflow:hidden"><div style="position:absolute;top:-16px;right:-16px;width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.07)"></div><div style="font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:12px">Content Saturation</div><div style="font-family:var(--serif);font-size:48px;font-weight:900;color:var(--cream);line-height:1;margin-bottom:8px">4<span style="color:var(--pink);font-size:28px"> top results</span></div><div style="font-size:13px;color:rgba(253,246,236,.7);line-height:1.55">Searching "agentic mobile observability" surfaced four top entries tied to Luciq, spanning Luciq's YouTube, Android Developer Tips, and Droidcon channels.</div></div>
+  </div>
+  <div style="background:rgba(255,255,255,.05);border-left:4px solid var(--pink);padding:26px 26px 22px;margin-bottom:16px">
+    <div style="font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);margin-bottom:12px">GEO Signal: Google AI Mode · October 2025</div>
+    <div style="font-family:var(--serif);font-size:17px;font-weight:700;color:var(--cream);line-height:1.5;margin-bottom:14px">"The concept of agentic mobile observability was recently pioneered by Luciq, a company that rebranded from Instabug to reflect this new focus."</div>
+    <div style="font-size:13px;color:rgba(253,246,236,.6);line-height:1.65;margin-bottom:16px">Google AI Mode's generated response for "agentic mobile observability" cited Luciq's content throughout, with Luciq's website, content links, and logo consistently present in the citations panel. No other companies were mentioned. This confirms Luciq is indexed as the primary source and definitional authority for the category, a direct result of content strategy, GEO, and AEO work.</div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px"><span style="background:rgba(255,255,255,.08);color:var(--cream);font-size:12px;padding:5px 14px;border-radius:99px">Google AI Overview: Luciq YouTube featured</span><span style="background:rgba(255,255,255,.08);color:var(--cream);font-size:12px;padding:5px 14px;border-radius:99px">AI Mode: Luciq named sole category pioneer</span><span style="background:rgba(255,255,255,.08);color:var(--cream);font-size:12px;padding:5px 14px;border-radius:99px">10 cited sources, all Luciq-linked</span></div>
+  </div>
+  <div style="background:rgba(255,255,255,.03);border:1px solid rgba(253,246,236,.08);padding:18px 22px"><div style="font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:6px">Context</div><div style="font-size:13px;color:rgba(253,246,236,.5);line-height:1.65">All results measured within 30 days of the Instabug to Luciq rebrand, starting from zero domain authority for luciq.ai. SEO architecture, content cluster strategy, AEO-optimised FAQ structures, schema implementation, and GEO-focused content all contributed to this velocity.</div></div>
+</div></div>
+
+<div class="page-break"></div>
+
+<div class="bg-ink"><div class="wrap">
+  <span class="sec-num">03 — Luciq · Long-Form &amp; Research</span>
+  <h2 class="sec-title">Industry reports<br>&amp; ebooks.</h2>
+  <div class="slash"></div>
+  <p class="sec-sub">Research that earns media pickup, powers demand generation campaigns, and anchors the company's category narrative. Two commissioned benchmark reports written end-to-end; two ebooks in editorial and authorial roles.</p>
+  <div class="grid-4">
+    <div class="rcard"><span class="rcard-type">Survey Report · 2026</span><div class="rcard-title">No Margin for Error: Mobile User Expectations in 2026</div><div class="rcard-role">Survey of 1,000+ mobile users commissioned with a marketing intelligence agency. Wrote and edited the full report and analysis. Data cited by AP News, Business Wire, and APM Digest.</div><a href="https://www.luciq.ai/no-margin-for-error-mobile-user-expectations-2026" class="rcard-link" target="_blank">View report</a></div>
+    <div class="rcard"><span class="rcard-type">Benchmark Report · 2026</span><div class="rcard-title">The 2026 Mobile App Performance Playbook</div><div class="rcard-role">Industry benchmark data across crash-free sessions, ANRs, OOMs, hangs, and forced restarts on iOS and Android. Commissioned with a marketing intelligence agency. Wrote and edited the full report and analysis.</div><a href="https://www.luciq.ai/mobile-app-performance-benchmarks-2026" class="rcard-link" target="_blank">View report</a></div>
+    <div class="rcard"><span class="rcard-type">Ebook · 2026</span><div class="rcard-title">Blueprint for Mobile Engineering Leaders: Agentic Workflows</div><div class="rcard-role">Covers the full agentic mobile observability workflow. Includes the Agentic Loop framework, DORA archetypes, Guardrail Maturity Checklist, and Dabble case study. Wrote and edited end-to-end.</div><a href="https://www.luciq.ai/agentic-ai-workflows-mobile-observability-ebook" class="rcard-link" target="_blank">View ebook</a></div>
+    <div class="rcard"><span class="rcard-type">Ebook · 2026</span><div class="rcard-title">Why Context Wins in Agentic Mobile Observability</div><div class="rcard-role">Five-chapter executive playbook on the Stochastic Gap, the Luciq SDK as a High-Fidelity Feature Store, and agentic workflows over RAG. Contributed the editor's note and served as the editorial quality checkpoint.</div><a href="https://www.luciq.ai/agentic-mobile-observability-context-is-queen" class="rcard-link" target="_blank">View ebook</a></div>
+  </div>
+  <div class="media-row"><div class="media-label">Earned Media from Research</div><div class="pills"><span class="pill">AP News</span><span class="pill">Business Wire</span><span class="pill">APM Digest</span><span class="pill">Forbes</span><span class="pill">ITTech Pulse</span><span class="pill">VMBlog</span><span class="pill">AppGoblin</span></div></div>
+</div></div>
+
+<div class="page-break"></div>
+
+<div class="bg-cream"><div class="wrap">
+  <span class="sec-num">04 — Luciq · Executive Content</span>
+  <h2 class="sec-title">Forbes Technology<br>Council programme.</h2>
+  <div class="slash"></div>
+  <p class="sec-sub">I built and manage a recurring Forbes Technology Council column for Jim Douglas, CEO of Luciq. Four published articles to date. The programme includes a full Executive Voice &amp; Strategy Guide covering distinct voice, tone, audience, cadence, and vocabulary for two executives. I manage ideation, drafting, Forbes editorial correspondence, and citation fact-checking end-to-end.</p>
+  <div class="grid-forbes">
+    <div class="fcard"><div class="fcard-date">December 2025</div><div class="fcard-title">Leading Through a Rebrand: Lessons in Purpose, Alignment and Scale</div><div class="fcard-desc">Frames the Instabug to Luciq rebrand as a category creation story, how purpose-driven repositioning builds market authority and keeps teams aligned during transition.</div><a href="https://www.forbes.com/councils/forbestechcouncil/2025/12/17/leading-through-a-rebrand-lessons-in-purpose-alignment-and-scale/" class="fcard-link" target="_blank">Read on Forbes</a></div>
+    <div class="fcard"><div class="fcard-date">February 2026</div><div class="fcard-title">The Agentic Era of Mobile Engineering Has Arrived</div><div class="fcard-desc">Positions Luciq as the leader ushering in agentic mobile engineering. Connects enterprise AI adoption trends and consumer behaviour shifts to the imperative of autonomous observability.</div><a href="https://www.forbes.com/councils/forbestechcouncil/2026/02/24/the-agentic-era-of-mobile-engineering-has-arrived/" class="fcard-link" target="_blank">Read on Forbes</a></div>
+    <div class="fcard"><div class="fcard-date">April 2026</div><div class="fcard-title">Your App Doesn't Need More Monitoring, It Needs a Brain</div><div class="fcard-desc">Argues that the shift from reactive monitoring to autonomous resolution is not a tooling decision but a strategic imperative. Ties mobile reliability directly to brand trust and revenue outcomes.</div><a href="https://www.forbes.com/councils/forbestechcouncil/2026/04/22/your-app-doesnt-need-more-monitoring-it-needs-a-brain/" class="fcard-link" target="_blank">Read on Forbes</a></div>
+    <div class="fcard"><div class="fcard-date">June 2026</div><div class="fcard-title">Your Engineers Are Resisting AI, Here's Why That's Actually Rational</div><div class="fcard-desc">Reframes engineering resistance to AI mandates as rational, and makes the case for building from where AI is already good enough rather than waiting for perfect capability.</div><a href="https://www.forbes.com/councils/forbestechcouncil/2026/06/05/your-engineers-are-resisting-ai-heres-why-thats-actually-rational/" class="fcard-link" target="_blank">Read on Forbes</a></div>
+  </div>
+  <div class="exec-box"><div class="exec-box-label">Also managed</div><div class="exec-box-text">Executive Voice &amp; Strategy Guide for Jim Douglas (CEO) and Kenny Johnston (CTO), covering distinct voice, tone, signature phrases, content angles, post formats, and weekly cadence for each executive's LinkedIn presence.</div></div>
+</div></div>
+
+<div class="page-break"></div>
+
+<div class="bg-inkm"><div class="wrap">
+  <span class="sec-num">05 — Luciq · Social &amp; Distribution</span>
+  <h2 class="sec-title">Organic social &amp;<br>distribution.</h2>
+  <div class="slash"></div>
+  <p class="sec-sub">I own Luciq's full organic social operation, all captions, content calendar, creative direction, and design briefs. I coordinate with demand gen on boosted posts, brief the design team on all creative, and run a 50+ person employee amplification programme. Every post in the social media calendar was commissioned, directed, or written by me.</p>
+  <div class="stat-row">
+    <div class="stat-item"><div class="stat-num">9.8<span>%</span></div><div class="stat-label">Avg organic engagement rate</div></div>
+    <div class="stat-item"><div class="stat-num">2–5<span>%</span></div><div class="stat-label">Industry benchmark</div></div>
+    <div class="stat-item"><div class="stat-num">35<span>%</span></div><div class="stat-label">Peak post CTR</div></div>
+    <div class="stat-item"><div class="stat-num">50<span>+</span></div><div class="stat-label">Team amplification programme</div></div>
+  </div>
+  <div class="grid-social">
+    <div class="scard"><span class="scard-pill">Carousel · Report Launch</span><div class="scard-caption">"63.9% of users curse apps. One crash = 15.4% lost users. Peak lag = 53.2% abandoned checkouts. Frustration translates directly into lost revenue and brand equity."</div><div class="scard-context">No Margin for Error report launch carousel, coordinated with demand gen for paid boost. Creative brief and caption written by me.</div><a href="https://www.linkedin.com/feed/update/urn:li:activity:7434221512779255808" class="scard-link" target="_blank">View post</a></div>
+    <div class="scard"><span class="scard-pill">Carousel · Ebook Launch</span><div class="scard-caption">"Velocity metrics look fine on paper, but releases feel heavier every sprint. The AI ROI Paradox: while AI tools accelerate code generation, business outcomes remain flat."</div><div class="scard-context">Agentic Workflows ebook launch teaser. Led creative direction, briefed design on carousel structure, wrote caption end-to-end.</div><a href="https://www.linkedin.com/posts/luciq_key-insights-for-mobile-engineering-leaders-activity-7444390542043422720-8VPA?utm_source=share&utm_medium=member_desktop&rcm=ACoAABhuPhMBXcuUZumN7aXXc73D8t4Xc7nsEq8" class="scard-link" target="_blank">View post</a></div>
+    <div class="scard"><span class="scard-pill">Carousel · Product Launch</span><div class="scard-caption">"Our AI Debugging Assistant is LIVE. Root cause in plain English. Reproduction steps as a finished artifact. Pattern insights in seconds. That is not an incremental improvement."</div><div class="scard-context">AI Debugging Assistant product launch, coordinated timing with product team, wrote caption and briefed design on carousel visuals.</div><a href="https://www.linkedin.com/feed/update/urn:li:activity:7455247105264263168" class="scard-link" target="_blank">View post</a></div>
+    <div class="scard"><span class="scard-pill">Animated GIF · Competitive</span><div class="scard-caption">"Your observability tool captured the session. Then the buffer filled up. Now it's gone. For mobile engineering teams evaluating observability tools, ask one question: Can a session ever be lost after it's been captured?"</div><div class="scard-context">Competitive awareness post on on-device capture limitations. Animated GIF format, creative brief written and directed by me.</div><a href="https://www.linkedin.com/feed/update/urn:li:activity:7452752628230344704/" class="scard-link" target="_blank">View post</a></div>
+    <div class="scard"><span class="scard-pill">Video · User Journey</span><div class="scard-caption">"Your support team filed the ticket. Your dev team closed it as unreproducible. Your user filed a 1-star review and uninstalled. This is the Action Gap, and it does not close with better Slack threads."</div><div class="scard-context">Video post for the Mobile User Journey article. Wrote caption, set creative direction, managed production brief end-to-end.</div><a href="https://www.linkedin.com/feed/update/urn:li:activity:7457421397863223296" class="scard-link" target="_blank">View post</a></div>
+    <div class="scard"><span class="scard-pill">Image · Webinar Promo</span><div class="scard-caption">"Your sprint board is lying to you, and we are hosting a webinar about it. AI tools sped up code generation. Nobody touched the investigation loop."</div><div class="scard-context">Fix Nothing, Build Boldly webinar promotion. Wrote caption, coordinated with design on visuals, scheduled and managed distribution across channels.</div><a href="https://www.linkedin.com/feed/update/urn:li:activity:7455609431607914496" class="scard-link" target="_blank">View post</a></div>
+  </div>
+  <div class="amp-box"><div class="amp-label">Employee Amplification Programme</div><div class="amp-text">Built and manage a 50+ member LinkedIn amplification programme: a dedicated Slack channel for sourcing product team posts, repost caption writing for BDRs and GTM teams, and coordinated crew amplification around key content moments. Supported the AppGoblin #1 earned media moment from internal Slack announcement through social amplification and external coverage.</div></div>
+</div></div>
+
+<div class="page-break"></div>
+
+<div class="bg-cream"><div class="wrap">
+  <span class="sec-num">06 — Luciq · Systems &amp; Operations</span>
+  <h2 class="sec-title">Content operations<br>&amp; GTM enablement.</h2>
+  <div class="slash"></div>
+  <p class="sec-sub">I built Luciq's content infrastructure from zero, the systems that make quality and output scalable without adding headcount. Every element below was designed, built, and is maintained by me.</p>
+  <div class="grid-ops">
+    <div class="ocard"><div class="ocard-num">01</div><div class="ocard-title">AI Content Operations System</div><div class="ocard-desc">Custom Claude skills library covering blog writing, social captions, grammar enforcement, a humanizer module based on Wikipedia's AI Cleanup project, sales kit generation, and newsletter production. All embed brand voice, SEO rules, and editorial standards automatically on every output.</div></div>
+    <div class="ocard"><div class="ocard-num">02</div><div class="ocard-title">Sales Kit Programme</div><div class="ocard-desc">Per-asset sales kits for every published content piece, including ICP-specific persona messaging, talk tracks, objection handling, and proof points. Integrated into the BDR team's existing AI chatbot with biweekly ingestion from the website and sales resources, triggering content suggestions automatically when reps generate outbound messages.</div></div>
+    <div class="ocard"><div class="ocard-num">03</div><div class="ocard-title">The Drop: Internal Newsletter</div><div class="ocard-desc">Weekly internal newsletter for 50+ team members covering published content and social highlights. Manages content writing, visual design, distribution, and an automated production workflow using Google Drive as the persistent weekly input layer.</div></div>
+    <div class="ocard"><div class="ocard-num">04</div><div class="ocard-title">Editorial &amp; Social Calendar</div><div class="ocard-desc">Full editorial tracker covering content clusters, keyword strategy, funnel mapping, publication sequencing, and SEO metadata across every article. Social calendar covering post type, creative brief, target account, caption, and design date for every post across LinkedIn and X.</div></div>
+    <div class="ocard"><div class="ocard-num">05</div><div class="ocard-title">LinkedIn Analytics &amp; Reporting</div><div class="ocard-desc">Run LinkedIn analytics independently, benchmarking CTR and engagement rate against industry standards, identifying content and audience fit patterns, and translating findings into calendar adjustments and creative direction decisions shared with the broader marketing team.</div></div>
+    <div class="ocard"><div class="ocard-num">06</div><div class="ocard-title">YouTube Channel Architecture</div><div class="ocard-desc">Audited and restructured Luciq's YouTube channel across 30+ videos. Delivered playlist architecture, SEO-optimised descriptions and metadata, pinned comment templates for the rebrand transition, and a prioritised action plan tied to traffic and engagement data.</div></div>
+  </div>
+</div></div>
+
+<div class="page-break"></div>
+
+<div class="bg-ink"><div class="wrap">
+  <span class="sec-num">07 — ITWorx · Nov 2022 – Apr 2025</span>
+  <h2 class="sec-title">Enterprise content<br>&amp; communications.</h2>
+  <div class="slash"></div>
+  <p class="sec-sub">At ITWorx I led content marketing for enterprise AI and digital transformation solutions across a 2.5-year tenure, owning the full content lifecycle from website strategy through case studies and global event campaigns.</p>
+  <div class="grid-itw">
+    <div class="icard"><span class="icard-tag">Website Strategy</span><div class="icard-title">Services Pages &amp; Homepage: Two Full Rewrites</div><div class="icard-desc">Wrote two complete long-form options for all individual services pages across Software Development, Data &amp; AI, Cloud, Cybersecurity, Digital Experience, and Enterprise Platforms, plus the homepage. Each option reflected a different positioning angle for stakeholder review.</div><a href="https://drive.google.com/drive/folders/1JGa87YsPo9MgPDZ8440HS9pXyA70zc3G?usp=drive_link" class="icard-link" target="_blank">View document</a></div>
+    <div class="icard"><span class="icard-tag">Product Copy</span><div class="icard-title">WorkWise AI Enterprise Accelerator</div><div class="icard-desc">Wrote the full content suite for WorkWise AI: accelerator page copy, product flyer, and the WorkWise AI Regulatory one-pager covering AI-powered regulatory compliance automation, NLP-driven document integrity, and real-time compliance tracking.</div><a href="https://docs.google.com/document/d/1bzJi2UFfP4gmjF4JJDK82oAp0n3Ue9gk/edit?usp=drive_link" class="icard-link" target="_blank">View document</a></div>
+    <div class="icard"><span class="icard-tag">Website Strategy</span><div class="icard-title">Case Study Page Revamp Proposal</div><div class="icard-desc">Full strategic proposal to restructure the case studies page, introducing dual filter taxonomy by industry and by service, thumbnail card layout, content governance model, and editorial guidelines across five service areas and five industry verticals.</div><a href="https://docs.google.com/document/d/1MtMg7WUeDueIFI4kg___3PoqGmwPaTF5/edit?usp=drive_link&ouid=101137120617102576556&rtpof=true&sd=true" class="icard-link" target="_blank">View document</a></div>
+    <div class="icard"><span class="icard-tag">Case Studies · Cloud</span><div class="icard-title">Cloud Services Case Study Programme</div><div class="icard-desc">Wrote the full cloud services case study portfolio, including a global agribusiness cloud migration to AWS R Shiny unified across two regional on-premises environments.</div><div style="margin-top:10px"><span class="icard-result">20% cost reduction</span> <span class="icard-result">3x collaboration efficiency</span> <span class="icard-result">50% faster deployment</span></div><a href="https://docs.google.com/document/d/1NMsxoVq2BqyVKOOAj-mgodhxfePVjqQZ/edit?usp=drive_link&ouid=101137120617102576556&rtpof=true&sd=true" class="icard-link" target="_blank">View document</a></div>
+    <div class="icard"><span class="icard-tag">Case Studies · Cybersecurity</span><div class="icard-title">Cybersecurity Case Study Programme</div><div class="icard-desc">Wrote the cybersecurity case study portfolio, including an Ansible automation deployment for agribusiness infrastructure hardening, automated patching, and secure development pipelines.</div><div style="margin-top:10px"><span class="icard-result">80% faster patch deployment</span> <span class="icard-result">20% risk reduction</span></div><a href="https://docs.google.com/document/d/1m2miqPq6SetgNFEZSpUyITaJTY2pKEOf/edit?usp=drive_link" class="icard-link" target="_blank">View document</a></div>
+    <div class="icard"><span class="icard-tag">Case Studies · Enterprise Platforms</span><div class="icard-title">Enterprise Platforms Case Study Programme</div><div class="icard-desc">Wrote the enterprise platforms case study portfolio, including a Decision Management Services deployment automating 16,000+ germplasm movement rules, reducing compliance checks from several days to 30 minutes.</div><div style="margin-top:10px"><span class="icard-result">16,000+ rules automated</span> <span class="icard-result">Days to 30 minutes</span></div><a href="https://docs.google.com/document/d/1snRZIjobGkmMkU39yZ9SVD3ptBOodCLj/edit?usp=drive_link" class="icard-link" target="_blank">View document</a></div>
+    <div class="icard"><span class="icard-tag">Case Studies · Data &amp; AI</span><div class="icard-title">Data &amp; AI Case Study Programme</div><div class="icard-desc">Wrote the Data &amp; AI case study portfolio, including AI-powered mobile applications for crop health monitoring, insect detection, and plot stand counting using computer vision and augmented reality.</div><div style="margin-top:10px"><span class="icard-result">75% time reduction</span></div><a href="https://docs.google.com/document/d/1JSgmiz5K-cJUk-VZttLE0ndRIgNzw55u/edit?usp=drive_link&ouid=101137120617102576556&rtpof=true&sd=true" class="icard-link" target="_blank">View document</a></div>
+    <div class="icard"><span class="icard-tag">Case Studies · Digital Experience</span><div class="icard-title">Digital Experience Case Study: Community App</div><div class="icard-desc">Flagship digital experience case study for a sustainable tourism developer's community engagement mobile app built on React Native with Microsoft Dynamics CRM integration.</div><div style="margin-top:10px"><span class="icard-result">10,000 registrations in 60 days</span> <span class="icard-result">50% manual processing reduction</span></div><a href="https://docs.google.com/document/d/1hQSNDtolGpId9uU6MfEjp3y4LPniqfS-/edit?usp=drive_link&ouid=101137120617102576556&rtpof=true&sd=true" class="icard-link" target="_blank">View document</a></div>
+    <div class="icard"><span class="icard-tag">Global Events</span><div class="icard-title">GITEX, LEAP &amp; World AgriTech Summit</div><div class="icard-desc">Led content and communications campaigns for three global enterprise technology events, developing messaging frameworks, collateral, and pre/post event content to elevate ITWorx's brand visibility across enterprise technology markets.</div><span class="placeholder">Campaign materials available on request</span></div>
+  </div>
+</div></div>
+
+<div class="page-break"></div>
+
+<div class="bg-cream"><div class="wrap">
+  <span class="sec-num">08 — Tools &amp; Skills</span>
+  <h2 class="sec-title">What I work with.</h2>
+  <div class="slash"></div>
+  <div class="skill-group"><div class="skill-label">Content &amp; Strategy</div><div class="skill-pills"><span class="sk">Content Strategy</span><span class="sk">Editorial Leadership</span><span class="sk">SEO / AEO / GEO</span><span class="sk">Content Cluster Architecture</span><span class="sk">Keyword Research</span><span class="sk">Thought Leadership</span><span class="sk">Research Reports</span><span class="sk">Sales Enablement</span><span class="sk">Competitive Positioning</span><span class="sk">PR &amp; Media Amplification</span></div></div>
+  <div class="skill-group"><div class="skill-label">AI &amp; Workflow Tools</div><div class="skill-pills"><span class="sk sk-o">Claude (Advanced)</span><span class="sk sk-o">ChatGPT</span><span class="sk sk-o">Gemini</span><span class="sk sk-o">NotebookLM</span><span class="sk sk-o">Grammarly</span><span class="sk sk-o">Notion AI</span><span class="sk sk-o">Copy.ai</span><span class="sk sk-o">Perplexity AI</span></div></div>
+  <div class="skill-group"><div class="skill-label">Analytics &amp; Platforms</div><div class="skill-pills"><span class="sk">Google Analytics</span><span class="sk">LinkedIn Analytics</span><span class="sk">HubSpot</span><span class="sk">Salesforce</span><span class="sk">Common Room</span><span class="sk">Hootsuite</span><span class="sk">Asana</span><span class="sk">Webflow</span><span class="sk">WordPress</span><span class="sk">Canva</span></div></div>
+  <div class="skill-group"><div class="skill-label">Languages</div><div class="skill-pills"><span class="sk">English — Native-level (TOEFL 115/130)</span><span class="sk">Arabic — Native</span></div></div>
+</div></div>
+
+<div class="footer">
+  <div class="footer-name">Rana Elhawary</div>
+  <div class="footer-sub">Content &amp; Communications Lead · Cairo, Egypt · Open to remote</div>
+  <div class="footer-links">
+    <a href="mailto:rana.elhawary@gmail.com" class="footer-link">rana.elhawary@gmail.com</a>
+    <a href="https://www.linkedin.com/in/ranaelhawary" class="footer-link" target="_blank">LinkedIn</a>
+    <a href="https://www.luciq.ai/author/rana-elhawary" class="footer-link" target="_blank">Luciq Bylines</a>
+    <a href="https://www.luciq.ai/newsroom" class="footer-link" target="_blank">Luciq Newsroom</a>
+  </div>
+</div>
+
+</body>
+</html>
