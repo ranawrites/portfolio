@@ -88,11 +88,11 @@ a:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:2
 <style>
 .sec{padding-block:clamp(64px,8vw,112px)}
 .sec+.sec{border-top:1px solid var(--rule)}
-.sec .inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:clamp(28px,5vw,80px)}
-.side{align-self:start}
+.sec .inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(28px,5vw,80px)}
+.side{align-self:start;container-type:inline-size}
 @media(min-width:900px){.side{position:sticky;top:96px}}
 .where{font-size:13.5px;font-weight:500;color:var(--link);margin-bottom:12px}
-.side h2{font-family:var(--serif);font-weight:800;font-stretch:82%;font-variation-settings:'opsz' 96;font-size:clamp(34px,4.2vw,52px);line-height:1.02;letter-spacing:-.01em;margin-bottom:18px}
+.side h2{font-family:var(--serif);font-weight:800;font-stretch:82%;font-variation-settings:'opsz' 96;font-size:clamp(24px,9.8cqi,44px);line-height:1.08;letter-spacing:-.01em;margin-bottom:18px}
 .side p{color:var(--muted);font-size:15.5px;max-width:42ch}
 @media(max-width:899px){.sec .inner{grid-template-columns:1fr}}
 .lede{font-family:var(--serif);font-weight:350;font-size:clamp(21px,2.3vw,27px);line-height:1.45;max-width:36ch;margin-bottom:48px}
@@ -149,6 +149,7 @@ a:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:2
       <article class="item"><span class="tag">Spoke article, mid funnel</span><div><h3><a href="https://www.luciq.ai/blog/mobile-app-crash-prioritization" target="_blank" rel="noopener">Mobile App Crash Prioritization: Stop Fixing the Loudest Crash First</a></h3><p>Challenges the default practice of fixing highest-volume crashes first. Introduces business-impact prioritisation using frustration-free session score. Targets alert fatigue in mobile engineering teams.</p></div></article>
       <article class="item"><span class="tag">Cross-platform, top of funnel</span><div><h3><a href="https://www.luciq.ai/blog/cross-platform-mobile-development" target="_blank" rel="noopener">The Hidden Cost of Cross-Platform Mobile Development Nobody Talks About</a></h3><p>Challenges the belief that cross-platform frameworks save net engineering time by exposing the observability and debugging costs that offset development gains.</p></div></article>
       <article class="item"><span class="tag">Feature flags, mid funnel</span><div><h3><a href="https://www.luciq.ai/blog/mobile-feature-flag-impact-monitoring" target="_blank" rel="noopener">Mobile Feature Flag Impact Monitoring: The Missing Half of Your Strategy</a></h3><p>Challenges the assumption that knowing a flag is on equals a safe dark launch. Introduces per-flag crash-free session monitoring and telemetry fusion as part of a coordinated release confidence cluster.</p></div></article>
+      <article class="item"><span class="tag">Customer case study</span><div><h3><a href="https://www.luciq.ai/customers/dabble" target="_blank" rel="noopener">How Dabble Protected $1M+ in Peak-Event Revenue</a></h3><p>Case study for Dabble, an Australian sports wagering company whose mobile app drives most of its revenue. Tells the story of moving from heavily sampled monitoring, where only 5 to 10% of sessions were visible, to full session capture, built around the engineering team's own account of peak-event pressure.</p><ul class="results"><li>MTTR down 60%</li><li>99.99% crash-free at peak events</li><li>20+ engineering hours back a week</li><li>Monthly to bi-weekly releases</li></ul></div></article>
       <article class="item"><span class="tag">Market validation</span><div><h3><a href="https://www.luciq.ai/blog/mobile-observability-luciq" target="_blank" rel="noopener">Mobile Observability: The Market Chose Luciq</a></h3><p>Top-of-funnel authority piece anchored in AppGoblin's Q1 2026 independent data. Luciq's +500% QoQ SDK growth, ranked #1 fastest-growing Business Tool on Google Play, confirmed in 80 production apps.</p></div></article>
       <article class="item"><span class="tag">Agentic AI, top of funnel</span><div><h3><a href="https://www.luciq.ai/blog/agentic-ai-workflows-mobile-engineering" target="_blank" rel="noopener">Agentic AI Workflows: Mobile Reliability and Business Impact</a></h3><p>Top-of-funnel cluster entry point. Reframes agentic workflows from a feature discussion into an operating risk and business impact narrative. Feeds qualified readers toward the ebook without requiring prior context.</p></div></article>
     </div>
