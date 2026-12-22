@@ -37,16 +37,15 @@ a:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:2
 <header class="bar"><div class="inner">
   <a class="me" href="#top">Rana Elhawary</a>
   <nav aria-label="Sections">
-    <a href="#writing">Writing</a><a href="#search">Search results</a><a href="#research">Research</a><a href="#forbes">Forbes</a><a href="#social">Social</a><a href="#operations">Operations</a><a href="#itworx">ITWorx</a><a href="#scripts">Video scripts</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    <a href="#writing">Writing</a><a href="#search">Search results</a><a href="#research">Research</a><a href="#forbes">Forbes</a><a href="#social">Social</a><a href="#operations">Operations</a><a href="#itworx">ITWorx</a><a href="#scripts">Video</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
   </nav>
 </div></header>
 
 <style>
 .hero{background:var(--red);color:#FFF6F2;position:relative;overflow:hidden}
-.hero .inner{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);padding-block:clamp(56px,9vw,112px) clamp(36px,4vw,48px);align-items:end}
-.hero .inner.low{display:block;padding-block:0 clamp(28px,4vw,48px)}
+.hero .inner{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);padding-block:clamp(56px,8vw,104px);align-items:end}
 .hero .kicker{font-size:15px;color:rgba(255,246,242,.78);margin-bottom:18px}
-.hero h1{font-family:var(--serif);font-weight:850;font-stretch:72%;font-variation-settings:'opsz' 144;font-size:clamp(76px,13vw,184px);line-height:.84;letter-spacing:-.02em;margin-bottom:32px}
+.hero h1{font-family:var(--serif);font-weight:850;font-stretch:72%;font-variation-settings:'opsz' 144;font-size:clamp(56px,7.4vw,108px);line-height:.9;letter-spacing:-.02em;margin-bottom:32px}
 .hero h1 span{display:block}
 .hero .role{font-family:var(--serif);font-weight:350;font-size:clamp(20px,2.2vw,26px);line-height:1.35;max-width:30ch;margin-bottom:28px}
 .hero .contact{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:14.5px;font-weight:500}
@@ -58,11 +57,6 @@ a:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:2
 .toc a b{font-family:var(--serif);font-weight:600;font-size:19px}
 .toc a i{font-style:normal;font-size:12.5px;color:rgba(255,246,242,.7);text-align:right}
 .toc a:hover b{color:#FFD3DD}
-.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,246,242,.22)}
-.figs div{padding:22px clamp(12px,2vw,28px) 26px 0}
-.figs div+div{padding-left:clamp(12px,2vw,28px);border-left:1px solid rgba(255,246,242,.22)}
-.figs strong{display:block;font-family:var(--serif);font-weight:800;font-stretch:80%;font-size:clamp(34px,5vw,56px);line-height:1}
-.figs span{font-size:13.5px;color:rgba(255,246,242,.8)}
 @media(max-width:860px){.hero .inner{grid-template-columns:1fr}.hero h1{margin-bottom:24px}}
 </style>
 <section class="hero" id="top">
@@ -86,14 +80,9 @@ a:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:2
       <a href="#social"><b>Organic social</b><i>Luciq</i></a>
       <a href="#operations"><b>Content operations</b><i>Luciq</i></a>
       <a href="#itworx"><b>Enterprise content</b><i>ITWorx</i></a>
-      <a href="#scripts"><b>Video scripts</b><i>Samples</i></a>
+      <a href="#scripts"><b>Video and scripts</b><i>Samples</i></a>
     </div>
   </div>
-  <div class="inner low"><div class="figs">
-    <div><strong>20+</strong><span>authored articles</span></div>
-    <div><strong>4</strong><span>Forbes columns</span></div>
-    <div><strong>2</strong><span>industry reports</span></div>
-  </div></div>
 </section>
 
 <style>
@@ -362,17 +351,30 @@ a:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:2
 .scripts .len{font-size:13px;color:var(--link);font-weight:500}
 .scripts h3{font-family:var(--serif);font-weight:700;font-size:21px;line-height:1.2}
 .scripts p{font-size:14px;color:var(--muted)}
+.feature{background:var(--tint);padding:28px clamp(20px,3vw,34px);margin-bottom:40px;border-top:3px solid var(--red)}
+.feature .fmt{font-size:13px;font-weight:500;color:var(--link);margin-bottom:8px}
+.feature h3{font-family:var(--serif);font-weight:750;font-size:clamp(24px,2.6vw,32px);line-height:1.1;margin-bottom:12px}
+.feature p{font-size:15.5px;color:var(--muted);max-width:68ch}
+.feature .results li{background:var(--paper)}
+#scripts .sub{font-family:var(--serif);font-weight:600;font-size:19px;margin-bottom:16px}
 .cta{display:inline-block;margin-top:26px;background:var(--red);color:#FFF6F2;font-weight:600;font-size:15px;text-decoration:none;padding:13px 22px;border-radius:2px}
 .cta:hover{background:var(--red-2)}
 @media(max-width:760px){.scripts{grid-template-columns:1fr}}
 </style>
 <section class="sec" id="scripts"><div class="inner">
   <div class="side">
-    <p class="where">Writing samples</p>
-    <h2>Video scripts.</h2>
-    <p>Talking-to-camera scripts written for a go-to-market colleague's LinkedIn video series, each with delivery notes, timings and B-roll direction.</p>
+    <p class="where">Luciq and writing samples</p>
+    <h2>Video and scripts.</h2>
+    <p>Data-led video for the brand, and talking-to-camera scripts with delivery notes, timings and B-roll direction.</p>
   </div>
   <div>
+    <div class="feature">
+      <p class="fmt">Luciq, year-in-review film, 2026</p>
+      <h3>Luciq 2026 Wrapped</h3>
+      <p>A 26-second year-in-review film built on real platform data. I worked with the data team to pull and verify eleven months of figures across sessions, crashes, hangs and AI agent activity, then wrote the film beat by beat to a 128 bpm track: on-screen copy, the data point behind every line, motion direction and accuracy rules for the designer, such as which counts can be called "agent calls" and which totals should not be shown as adding up. I then built the motion version and the social cuts with Claude Code.</p>
+      <ul class="results"><li>Data verified with the data team</li><li>Beat-by-beat script and motion direction</li><li>Motion build and social cuts in Claude Code</li></ul>
+    </div>
+    <p class="sub">Talking-to-camera scripts for a go-to-market colleague's LinkedIn video series</p>
     <div class="scripts">
       <a href="scripts.html#the-15-percent"><span class="len">About 1:49, data story</span><h3>The 15% You Never Hear From</h3><p>The most expensive customer is the one who never complains.</p></a>
       <a href="scripts.html#ghosted"><span class="len">About 1:52, pattern-interrupt hook</span><h3>Ghosted</h3><p>Opens like a dating story, then turns to users who silently delete your app.</p></a>
