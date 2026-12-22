@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rana Elhawary, ITWorx Website Copy</title>
+<meta name="description" content="Website copy written by Rana Elhawary for ITWorx: services pages, enterprise accelerator pages, and two long-form options for the homepage and services pages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wdth,wght@0,8..144,50..150,300..900;1,8..144,50..150,300..900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#8B0000;--red-2:#A01020;--link:#B3102A;--pink:#E8185A;--paper:#FFFFFF;--tint:#FBF3F2;--ink:#1A0A08;--muted:#65544E;--rule:#EADCD8;--serif:'Roboto Serif',Georgia,serif;--sans:'Poppins',system-ui,sans-serif;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:2px}
+.inner{max-width:1240px;margin:0 auto;padding-inline:clamp(20px,5vw,56px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.bar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.bar .inner{display:flex;align-items:center;gap:24px;height:60px}
+.bar .me{flex:none;font-family:var(--serif);font-weight:800;font-size:19px;text-decoration:none;color:var(--red)}
+.bar nav{display:flex;gap:22px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.bar nav a{flex:none;font-size:13.5px;font-weight:500;text-decoration:none;color:var(--muted);padding:8px 0}
+.bar nav a:hover{color:var(--red)}
+
+.hero{background:var(--red);color:#FFF6F2}
+.hero .inner{padding-block:clamp(48px,7vw,88px)}
+.hero .kicker{font-size:15px;color:rgba(255,246,242,.8);margin-bottom:14px}
+.hero h1{font-family:var(--serif);font-weight:850;font-size:clamp(40px,6vw,76px);line-height:1;letter-spacing:-.01em;margin-bottom:20px}
+.hero p.lead{font-family:var(--serif);font-weight:350;font-size:clamp(18px,2vw,22px);line-height:1.45;max-width:60ch;margin-bottom:36px}
+.index{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;border-top:2px solid #FFF6F2;padding-top:20px}
+.index h3{font-family:var(--serif);font-weight:700;font-size:19px;margin-bottom:10px}
+.index ul{list-style:none;padding:0;font-size:14px;color:rgba(255,246,242,.88)}
+.index li{margin-bottom:8px}
+.index a{text-decoration:none;border-bottom:1px solid rgba(255,246,242,.35)}
+.index a:hover{border-color:var(--pink)}
+
+.group{padding-block:clamp(56px,7vw,96px)}
+.group+.group{border-top:1px solid var(--rule)}
+.where{font-size:13.5px;font-weight:500;color:var(--link);margin-bottom:10px}
+.group h2{font-family:var(--serif);font-weight:800;font-size:clamp(30px,4vw,46px);line-height:1.05;margin-bottom:12px}
+.group .intro{color:var(--muted);max-width:66ch;margin-bottom:36px}
+.pages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:28px;align-items:start}
+
+.page{border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--paper);box-shadow:0 1px 0 var(--rule)}
+.chrome{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--tint);border-bottom:1px solid var(--rule)}
+.chrome span{width:9px;height:9px;border-radius:50%;background:#E3CFCB}
+.chrome em{font-style:normal;font-size:12.5px;color:var(--muted);margin-left:10px}
+.pg{padding:24px clamp(18px,2.6vw,30px) 26px}
+.pg-h1{font-family:var(--serif);font-weight:750;font-size:clamp(22px,2.3vw,27px);line-height:1.2;margin-bottom:14px;color:var(--ink)}
+.pg p{color:#3D2C26;margin-bottom:12px;max-width:70ch}
+.pg p.h{font-family:var(--serif);font-weight:700;font-size:17.5px;color:var(--ink);margin:16px 0 6px}
+.pg ul,.pg ol{padding-left:20px;margin:4px 0 14px;color:#3D2C26}
+.pg li{margin-bottom:6px}
+.pg li p{margin-bottom:4px}
+.pg strong{color:var(--ink);font-weight:600}
+.pg blockquote{margin:0}
+
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start}
+.opt h3{font-family:var(--serif);font-weight:750;font-size:24px;margin-bottom:6px}
+.opt .how{font-size:14.5px;color:var(--muted);margin-bottom:18px}
+.opt .page{margin-bottom:16px}
+details.svc{border:1px solid var(--rule);border-radius:10px;margin-bottom:10px;background:var(--paper)}
+details.svc summary{cursor:pointer;padding:14px 18px;font-family:var(--serif);font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.svc summary::after{content:"+";color:var(--link);font-family:var(--sans);font-weight:600}
+details.svc[open] summary::after{content:"\2212"}
+details.svc[open] summary{border-bottom:1px solid var(--rule)}
+@media(max-width:900px){.opts{grid-template-columns:1fr}}
+
+.foot{background:var(--ink);color:#FFF6F2}
+.foot .inner{padding-block:48px}
+.foot p{font-size:14.5px;color:rgba(255,246,242,.75);max-width:70ch;margin-bottom:18px}
+.foot a{font-weight:500;color:#FFF6F2;text-decoration:none;border-bottom:1.5px solid var(--pink);padding-bottom:2px;margin-right:24px}
+</style>
+</head>
+<body id="top">
+<header class="bar"><div class="inner">
+  <a class="me" href="index.html">Rana Elhawary</a>
+  <nav aria-label="Sections">
+    <a href="#services">Services pages</a><a href="#accelerators">Accelerator pages</a><a href="#options">Homepage options</a><a href="index.html#writing">Back to portfolio</a>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="inner">
+  <p class="kicker">Writing samples, ITWorx, 2022 to 2025</p>
+  <h1>Website and product copy</h1>
+  <p class="lead">Copy I wrote for the ITWorx website: five services pages, five enterprise accelerator pages, and two complete long-form options for the homepage and services pages, each taking a different positioning angle for stakeholder review.</p>
+  <div class="index">
+    <div><h3>Services pages</h3><ul><li><a href="#svc-cybersecurity-services">Cybersecurity Services</a></li><li><a href="#svc-cloud-services">Cloud Services</a></li><li><a href="#svc-data-ai-services">Data &amp; AI Services</a></li><li><a href="#svc-enterprise-platforms">Enterprise Platforms</a></li><li><a href="#svc-digital-experience">Digital Experience</a></li></ul></div>
+    <div><h3>Accelerator pages</h3><ul><li><a href="#acc-workwise-ai-accelerator">WorkWise AI Accelerator</a></li><li><a href="#acc-dozen-accelerator">DoZen Accelerator</a></li><li><a href="#acc-project-health-check-accelerator">Project Health Check Accelerator</a></li><li><a href="#acc-ai-readiness-accelerator">AI Readiness Accelerator</a></li><li><a href="#acc-cloud-assessment-accelerator">Cloud Assessment Accelerator</a></li></ul></div>
+    <div><h3>Homepage and services, two options</h3><ul><li><a href="#opt1">Option 1: explain the offer</a></li><li><a href="#opt2">Option 2: lead with benefits</a></li></ul></div>
+  </div>
+</div></section>
+
+<section class="group" id="services"><div class="inner">
+  <p class="where">ITWorx website</p>
+  <h2>Services pages</h2>
+  <p class="intro">Page copy for each of the company's service areas: a headline and promise, the core capabilities, and a closing reason to choose ITWorx.</p>
+  <div class="pages"><article class="page" id="svc-cybersecurity-services"><div class="chrome"><span></span><span></span><span></span><em>Cybersecurity Services page</em></div><div class="pg"><p class="pg-h1">Cybersecurity Excellence: Safeguarding Your Digital Assets</p><p>Our comprehensive cybersecurity services are designed to protect your infrastructure, mitigate risks, and ensure secure access, empowering your organization to thrive in a complex threat landscape.</p>
+<p class="h">Infrastructure Hardening</p>
+<p>Fortify your systems with our Infrastructure Hardening services, implementing industry standards to protect against potential threats.</p>
+<p class="h">Vulnerability Scanning and Remediation</p>
+<p>Identify and address vulnerabilities with our scanning and remediation services, ensuring a secure environment and preventing breaches.</p>
+<p class="h">Zero Trust Preparedness</p>
+<p>Adopt a Zero Trust framework with our services, ensuring only authorized users and devices access critical resources with strict controls.</p>
+<p class="h">Identity and Access Management (IAM)</p>
+<p>Secure your data with IAM solutions that ensure appropriate access, reduce the risk of unauthorized access, and align with your business needs.</p>
+<p class="h">The ITWorx Cybersecurity Advantage</p>
+<p>Choose ITWorx for dedicated cybersecurity protection. Our expertise in infrastructure hardening, vulnerability management, and Zero Trust ensures your organization is ready for any challenge.</p>
+</div></article>
+<article class="page" id="svc-cloud-services"><div class="chrome"><span></span><span></span><span></span><em>Cloud Services page</em></div><div class="pg"><p class="pg-h1">Cloud Excellence: Empowering Your Digital Future</p><p>Our cloud services enable seamless transformation, optimize your operations, and secure your infrastructure, empowering your organization to thrive in the cloud-driven world.</p>
+<p class="h">Cloud Migration: Seamlessly transition to the cloud with minimal disruption to your operations.</p>
+<ul>
+<li><p>Comprehensive cloud migration</p></li>
+<li><p>Data &amp; application migration</p></li>
+<li><p>Cloud backup &amp; monitoring</p></li>
+<li><p>Secure network setup &amp; management</p></li>
+</ul>
+<p class="h">Cloud Infrastructure Management: Optimize and secure your cloud environment for efficiency and cost-effectiveness.</p>
+<ul>
+<li><p>Infrastructure security hardening</p></li>
+<li><p>Automated installation &amp; updates</p></li>
+<li><p>Continuous integration pipelines</p></li>
+<li><p>Cost monitoring</p></li>
+</ul>
+<p class="h">DevSecOps: Secure your development lifecycle with an agile, integrated approach to cloud management.</p>
+<ul>
+<li><p>Security audits &amp; remediation</p></li>
+<li><p>Automated vulnerability management</p></li>
+<li><p>Full DevOps implementation</p></li>
+</ul>
+<p class="h">Advanced Infrastructure: Align your IT services with your business goals through expert consultation and management.</p>
+<ul>
+<li><p>Migration &amp; optimization</p></li>
+<li><p>Security for Fortune 100s &amp; governments</p></li>
+<li><p>Digital hardening for mission-critical systems</p></li>
+</ul>
+<p class="h">IT Services Management &amp; Consultation: Enhance performance, security, and scalability with our advanced infrastructure services.</p>
+<ul>
+<li><p>Business analysis &amp; project management</p></li>
+<li><p>Tailored software development</p></li>
+<li><p>Strategic IT audits &amp; compliance</p></li>
+</ul>
+<p class="h">What Makes ITWorx Your Ideal Cloud Partner?</p>
+<p>ITWorx is dedicated to transforming businesses through cutting-edge cloud services. By leveraging our expertise in cloud technology and commitment to excellence, we ensure that your cloud journey is efficient, secure, and aligned with your business objectives.</p>
+</div></article>
+<article class="page" id="svc-data-ai-services"><div class="chrome"><span></span><span></span><span></span><em>Data &amp; AI Services page</em></div><div class="pg"><p class="pg-h1">Data &amp; AI Services: Powering Your Business with Intelligence</p><p>Harness data and AI to drive smarter decisions, optimize operations, and unlock new opportunities. Our Data &amp; AI services empower your organization in a data-driven world.</p>
+<p class="h">Generative AI and Chatbots</p>
+<p>Enhance interactions with real-time, personalized AI solutions, improving efficiency for customers and internal teams.</p>
+<p class="h">Advanced Analytics and Machine Learning</p>
+<p>Uncover insights and predictive patterns with our analytics and machine learning services seamlessly integrated with your systems.</p>
+<p class="h">Data Engineering and Lakehousing</p>
+<p>Build a scalable data foundation with our engineering and lakehousing services, ensuring clean and accessible data for analysis.</p>
+<p class="h">Data Visualization and Business Intelligence</p>
+<p>Transform complex data into actionable insights with intuitive dashboards that drive better business decisions.</p>
+<p class="h">Data Governance and Cataloging</p>
+<p>Ensure data integrity and compliance with our governance and cataloging services, securing and organizing your enterprise data.</p>
+<p class="h">The ITWorx Data &amp; AI Advantage</p>
+<p>Empowering enterprises and governments through Digital Transformation and AI, ITWorx integrates Data &amp; AI with our Software Development, UX/UI, Business Analysis, and Project Management expertise. Our solutions are designed to drive innovation and success, aligning with your strategic goals.</p>
+</div></article>
+<article class="page" id="svc-enterprise-platforms"><div class="chrome"><span></span><span></span><span></span><em>Enterprise Platforms page</em></div><div class="pg"><p class="pg-h1">Enterprise Platforms: Driving Efficiency and Innovation</p><p>Leverage enterprise platforms to streamline operations, enhance customer relationships, and drive digital transformation. Our services empower your organization to thrive in a competitive landscape.</p>
+<p class="h">Business Process Automation</p>
+<p>Streamline workflows, reduce manual tasks, and boost efficiency with our tailored automation solutions.</p>
+<p class="h">Dynamics 365 &amp; Power Platforms</p>
+<p>Leverage Dynamics 365 and Power Platforms to automate processes and improve decision-making.</p>
+<p class="h">Enterprise Architecture</p>
+<p>Develop a scalable, secure IT architecture that aligns with your business strategy and adapts to future needs.</p>
+<p class="h">Customer Relationship Management (CRM) Solutions</p>
+<p>Enhance customer engagement with CRM tools like Dynamics 365, driving sales and stronger relationships.</p>
+<p class="h">The ITWorx Enterprise Advantage</p>
+<p>ITWorx combines Software Development, UX/UI, Business Analysis, and Project Management expertise with our Enterprise Platforms services. This holistic approach ensures your platforms are user-friendly, aligned, and efficiently managed. Partner with ITWorx to drive innovation and streamline your enterprise operations.</p>
+</div></article>
+<article class="page" id="svc-digital-experience"><div class="chrome"><span></span><span></span><span></span><em>Digital Experience page</em></div><div class="pg"><p class="pg-h1">Digital Experience: Transforming Interactions with Innovation</p><p>Our digital experience services drive transformation, connect, and engage, empowering your organization to excel in a dynamic digital landscape.</p>
+<p><strong>Digital &amp; App Innovation</strong> <br />
+Elevate your business with our bespoke Digital &amp; App Innovation services. Using advanced technologies and AI insights, we craft custom apps and digital solutions to enhance user engagement and drive operational efficiency, ensuring measurable results. </p>
+<p><strong>Omni-Channel Customer Engagement</strong> <br />
+Deliver a unified and personalized customer experience across all channels with our Omni-Channel solutions. Our comprehensive approach integrates all customer interactions, online and offline, using top-notch UX/UI design and unified customer data to boost satisfaction and loyalty. </p>
+<p><strong>Web Solutions</strong> <br />
+Make a stellar first impression with our Web Solutions. We specialize in creating responsive, SEO-optimized websites, combining superb UX/UI design and robust development. Our solutions, from e-commerce to corporate sites, are designed to enhance online visibility and user experience. </p>
+<p><strong>Mobile Solutions</strong> <br />
+Adapt to the mobile-centric world with our comprehensive Mobile Solutions. From app development to responsive design, we ensure your brand excels on all devices. Our mobile apps are crafted with the best UX/UI practices and backed by agile project management. </p>
+<p><strong>Content Management</strong> <br />
+Master your messaging with our Content Management services. We provide advanced tools and strategies for effective content creation, management, and distribution, ensuring your content is impactful, SEO-friendly, and perfectly aligned with your business objectives. </p>
+<p class="h">Empower Your Digital Transformation with ITWorx</p>
+<p>At ITWorx, we harness the power of digital transformation and AI to create exceptional digital experiences. Partner with us to build the future of your business, one innovative solution at a time.</p>
+</div></article>
+</div>
+</div></section>
+
+<section class="group" id="accelerators"><div class="inner">
+  <p class="where">ITWorx website, product copy</p>
+  <h2>Enterprise accelerator pages</h2>
+  <p class="intro">Product pages for the company's packaged offers, from AI products like WorkWise AI and DoZen to step-by-step service offers like the AI Readiness and Cloud Assessment accelerators.</p>
+  <div class="pages"><article class="page" id="acc-workwise-ai-accelerator"><div class="chrome"><span></span><span></span><span></span><em>WorkWise AI Accelerator page</em></div><div class="pg"><p class="pg-h1">WorkWise AI Enterprise Accelerator: Revolutionizing Enterprise Knowledge and Data Navigation</p><p>Transform your organization's access to data and knowledge with WorkWise AI, an enterprise accelerator designed to streamline information retrieval and enhance employee efficiency through AI-driven insights.</p>
+<p class="h">Conversational AI</p>
+<p>Powered by natural language understanding, our chatbot autonomously learns from your company’s knowledge repositories.</p>
+<p class="h">Knowledge Base</p>
+<p>Centralizes knowledge and resources for swift, personalized responses, customized to your company’s policies and resources. Say goodbye to the confusion of scattered information across systems and platforms.</p>
+<p class="h">Omnichannel Accessibility</p>
+<p>Access information in your preferred language from anywhere, whether you’re at your desk, working from home, or on the go.</p>
+<p class="h">Insights &amp; Real-Time Feedback</p>
+<p>Unlock a deeper understanding of employee engagement with employee feedback mechanism and intuitive analytics to measure engagement, track initiatives, and optimize operations.</p>
+<p class="h">Why Choose WorkWise AI?</p>
+<p>WorkWise AI transforms data navigation and boosts productivity. Seamlessly integrated with DoZen, it empowers employees with instant, accurate answers, driving business success. Embrace innovation and a future-ready strategy.</p>
+</div></article>
+<article class="page" id="acc-dozen-accelerator"><div class="chrome"><span></span><span></span><span></span><em>DoZen Accelerator page</em></div><div class="pg"><p class="pg-h1">DoZen Enterprise Accelerator: Transforming Digital Experiences into Enterprise Success</p><p>Empower your organization with DoZen, an enterprise accelerator that enhances digital experiences, optimizes content management, and drives operational efficiency through advanced AI and seamless integrations.</p>
+<p class="h">Communications</p>
+<p>Encourage meaningful connections across the organization by easily publishing content and enabling employees to easily discover relevant communications and communities.</p>
+<p class="h">Communities</p>
+<p>Increase engagement and conversation through user-generated content with reactions, ratings, and commenting features.</p>
+<p class="h">Self-Service</p>
+<p>Seamlessly integrated apps give employees access to the enterprise systems and resources they need to complete everyday tasks from service requests to benefits.</p>
+<p class="h">Insights</p>
+<p>Understand employee journeys and gain deep insights into workforce data for strategic decision-making purposes.</p>
+<p>Why DoZen?</p>
+<p>DoZen is an enterprise accelerator, not just a digital platform. It enhances employee experiences, streamlines workflows, and integrates seamlessly with your systems, driving real business results. Flexible and scalable, DoZen is the ideal solution for organizations aiming to lead in a fast-paced digital world.</p>
+</div></article>
+<article class="page" id="acc-project-health-check-accelerator"><div class="chrome"><span></span><span></span><span></span><em>Project Health Check Accelerator page</em></div><div class="pg"><p class="pg-h1">Project Health Check: Your Roadmap to Project Success</p><p>Our Projects Health Check Solution Accelerator leverages our deep PMO experience to evaluate the entire project portfolio, identify areas for improvement, and develop strategic recommendations to ensure successful project delivery and optimal performance.</p>
+<p>Follow our proven step-by-step approach to ensure your projects achieve optimal performance and successful delivery.</p>
+<ol type="1">
+<li><p>Assess</p>
+<ol type="a">
+<li><p>What We Do: Conduct a comprehensive review of project documentation, budget, and timelines</p></li>
+<li><p>How It Helps: Provides a clear understanding of your project's current status and identifies initial pain points through stakeholder interviews</p></li>
+</ol></li>
+<li><p>Analyze</p>
+<ol type="a">
+<li><p>What We Do: Analyze project performance metrics and key performance indicators (KPIs)</p></li>
+<li><p>How It Helps: Pinpoints bottlenecks and inefficiencies that may be hindering your project's success</p></li>
+</ol></li>
+<li><p>Mitigate</p>
+<ol type="a">
+<li><p>What We Do: Assess current risks and issues affecting project progress</p></li>
+<li><p>How It Helps: Develops effective mitigation strategies and contingency plans to prevent potential disruptions</p></li>
+</ol></li>
+<li><p>Recover</p>
+<ol type="a">
+<li><p>What We Do: Create a detailed recovery roadmap to address the identified issues</p></li>
+<li><p>How It Helps: Provides the necessary support to get your project back on track, ensuring momentum is regained</p></li>
+</ol></li>
+<li><p>Deliver</p>
+<ol type="a">
+<li><p>What We Do: Seamlessly transition project responsibilities to ITWorx</p></li>
+<li><p>How It Helps: Offers full delivery ownership and end-to-end management, ensuring successful project completion and integration with existing resources</p></li>
+</ol></li>
+</ol>
+<p>Why Choose ITWorx?</p>
+<p>Empowering enterprises and governments through Digital Transformation and AI, ITWorx offers a structured, step-by-step approach to project success. Our Project Health Check accelerator ensures your projects are efficiently managed, risks are mitigated, and outcomes are optimized. Trust our expertise to guide your projects to successful delivery.</p>
+</div></article>
+<article class="page" id="acc-ai-readiness-accelerator"><div class="chrome"><span></span><span></span><span></span><em>AI Readiness Accelerator page</em></div><div class="pg"><p class="pg-h1">Empower Your Enterprise with ITWorx AI Accelerator</p><p>Transform data into actionable insights with our expert AI solutions. Unlock new opportunities and achieve real impact.</p>
+<p><strong>Years of Innovation:</strong> We have a longstanding history of delivering advanced analytics and AI solutions that provide measurable ROI.</p>
+<p><strong>Your AI Partner</strong>: We collaborate closely with you to identify and implement AI solutions that give you a significant advantage in the market.</p>
+<p><strong>AI Accelerator</strong>: Our AI Accelerator follows a structured approach to ensure successful AI integration and implementation.</p>
+<ol type="1">
+<li><p>Identify: Uncovering High-Impact Use Cases </p>
+<ol type="a">
+<li><p>Define the problem. </p></li>
+<li><p>Analyze compliance and market factors. </p></li>
+<li><p>Identify relevant use cases. </p></li>
+</ol></li>
+<li><p>Assess: Conducting a Comprehensive Evaluation </p>
+<ol type="a">
+<li><p>Identify data sources and conduct model workshops. </p></li>
+<li><p>Validate technologies and infrastructure with PoC. </p></li>
+<li><p>Evaluate PoC, plan next steps, and report on gaps. </p></li>
+</ol></li>
+<li><p>Build: Driving Implementation to Large-Scale Impact </p>
+<ol type="a">
+<li><p>Transition from PoC to production with planning and design. </p></li>
+<li><p>Develop, integrate data, and test machine learning models. </p></li>
+<li><p>Prepare for launch with staging deployment and user testing. </p></li>
+</ol></li>
+<li><p>Rollout &amp; Operate: Ensuring Seamless Deployment and Improvement </p>
+<ol type="a">
+<li><p>Manage change with a defined scope, stakeholders, and metrics. </p></li>
+<li><p>Engage stakeholders through communication, training, and monitoring. </p></li>
+<li><p>Roll out and operate with deployment, KPI monitoring, and AI model updates. </p></li>
+</ol></li>
+</ol>
+<p class="h">Ready to Unlock the Full Potential of Your Data?</p>
+<p>ITWorx offers a free AI Use Case Identification Consultation to help you get started on your AI journey. Our team is ready to collaborate with you to unlock the full potential of your data.</p>
+</div></article>
+<article class="page" id="acc-cloud-assessment-accelerator"><div class="chrome"><span></span><span></span><span></span><em>Cloud Assessment Accelerator page</em></div><div class="pg"><p class="pg-h1">Optimize Your Cloud Infrastructure with ITWorx</p><p>ITWorx empowers organizations to optimize their cloud environments. Our Cloud Assessment Solution Accelerator evaluates your infrastructure, offering strategic recommendations for enhanced performance, security, and cost-efficiency.</p>
+<p class="h">Optimize Your Cloud Infrastructure with ITWorx</p>
+<p>Embark on a Transformative Journey with Our Expert Guidance!</p>
+<p>Experience matters in cloud migration, management, and disaster recovery. ITWorx's certified experts know every platform inside and out.</p>
+<p>Let our expertise guide you to a successful cloud journey!</p>
+<p class="h">Cloud Assessment Accelerator</p>
+<p>Our proven process provides a clear path, minimizing risks and maximizing your cloud return on investment (ROI).</p>
+<ol type="1">
+<li><p>Initiation &amp; Planning: Defining the Objectives and Tailoring the Approach</p>
+<ol type="i">
+<li><p>Identify customer insights and strategic objectives.</p></li>
+<li><p>Evaluate the scope and variety of cloud workloads.</p></li>
+<li><p>Determine engagement duration and required ITWorx expertise.</p></li>
+</ol></li>
+<li><p>Data Collection: Streamlining Key Metrics</p>
+<ol type="i">
+<li><p>Analyze environment insights.</p></li>
+<li><p>Review current infrastructure &amp; security architecture.</p></li>
+<li><p>Assess costs and sustainability considerations.</p></li>
+</ol></li>
+<li><p>Current State Assessment: Conducting a Deep Dive</p>
+<ol type="i">
+<li><p>Analyze business value and multi-cloud security.</p></li>
+<li><p>Review performance, cost, and resource usage.</p></li>
+<li><p>Conduct a gap analysis against best practices and availability.</p></li>
+</ol></li>
+<li><p>Actions &amp; Guidance: Providing Actionable Recommendations</p>
+<ol type="i">
+<li><p>Summarize key opportunities and technical findings.</p></li>
+<li><p>Outline a roadmap for cloud enhancement and adoption.</p></li>
+<li><p>Recommend a migration strategy focused on security, performance, and cost optimization.</p></li>
+</ol></li>
+<li><p>The Way Forward: Turning Insights into Action</p>
+<ol type="i">
+<li><p>Implement report recommendations on security, cost optimization, performance, and disaster recovery.</p></li>
+<li><p>Execute a cloud adoption strategy, whether single, multi, or hybrid cloud.</p></li>
+<li><p>Migrate workloads using the 6 Rs: Rehost, Replatform, Repurchase, Refactor, Retain, and Retire.</p></li>
+</ol></li>
+</ol>
+<p class="h">End-to-End Solutions Provider: Bridging Infrastructure and Development for Complete Integration</p>
+<p class="h">Why Choose ITWorx?</p>
+<p>Leverage our extensive cloud expertise to ensure your environment is secure, efficient, and aligned with your business objectives. Our Cloud Assessment Solution Accelerator delivers actionable insights and strategic recommendations, empowering your cloud transformation.</p>
+</div></article>
+</div>
+</div></section>
+
+<section class="group" id="options"><div class="inner">
+  <p class="where">ITWorx website, positioning options</p>
+  <h2>Homepage and services: two options</h2>
+  <p class="intro">Two full versions of the homepage and the five main services pages, written for stakeholders to choose a direction. Open any services page to read it.</p>
+  <div class="opts">
+    <div class="opt" id="opt1"><h3>Option 1: explain the offer</h3><p class="how">Fuller prose that walks through each capability and how it is delivered.</p><article class="page" id="opt1-home"><div class="chrome"><span></span><span></span><span></span><em>Homepage</em></div><div class="pg"><p class="pg-h1">ITWorx: Your Trusted Partner for AI, Digital Transformation and Cloud</p><p>At ITWorx, we deliver cutting-edge solutions tailored to enterprises and governments. Our comprehensive services include:</p>
+<p class="h">Software Development</p>
+<p>Crafting innovative applications, managing content, enhancing user experiences, and developing mobile solutions. We ensure flexibility, timely delivery, and high-quality outcomes through Agile and SAFe methodologies.</p>
+<p class="h">Data &amp; AI</p>
+<p>Leveraging advanced analytics, chatbots, machine learning, generative AI, and data engineering to drive intelligent insights. Our solutions transform data into actionable insights, driving more intelligent decisions and innovation.</p>
+<p class="h">IT Infrastructure</p>
+<p>Providing robust infrastructure, cloud services, data estate management, and cybersecurity. We ensure your systems are secure, scalable, and efficient, with a focus on security and reliability.</p>
+<p class="h">Operational Excellence</p>
+<p>Ensuring project success through PMO, automated testing, DevOps, and DevSecOps. Our services streamline development and security processes, ensuring efficient and secure software delivery.</p>
+<p class="h">Enterprise Platforms</p>
+<p>Empowering businesses with Dynamics 365, Power Platform, enterprise architecture, and business process automation. We provide robust tools and frameworks to enhance business processes and drive efficiency.</p>
+</div></article>
+<details class="svc"><summary>Software Development services page</summary><div class="pg"><p><strong>Overview</strong>: ITWorx excels in software development, offering a suite of services designed to meet the unique needs of enterprises and governments. Our approach ensures flexibility, timely delivery, and high-quality outcomes.</p>
+<p><strong>Capabilities</strong>:</p>
+<ul>
+<li><p><strong>Applications Development</strong>: Our team develops custom software solutions that drive business efficiency and innovation. We focus on creating scalable, secure, user-friendly applications tailored to your needs. Whether it's a web application, desktop software, or a complex enterprise system, we ensure seamless integration and optimal performance.</p></li>
+<li><p><strong>Content Management</strong>: We provide robust content management systems (CMS) that streamline content workflows and enhance collaboration. Our CMS solutions are designed to handle large volumes of content, ensuring easy access, organization, and distribution across various platforms.</p></li>
+<li><p><strong>User Experience (UX) Design</strong>: Our UX design services focus on creating intuitive and engaging interfaces that enhance user satisfaction. We conduct thorough user research and usability testing to ensure our designs meet the needs and expectations of your target audience.</p></li>
+<li><p><strong>Mobile Solutions</strong>: We develop robust mobile applications that provide seamless on-the-go access to your services. Our mobile solutions are designed to be responsive, secure, and user-friendly, ensuring a consistent experience across all devices.</p></li>
+</ul>
+<p><strong>Why Choose ITWorx?</strong>:</p>
+<ul>
+<li><p><strong>Agile and SAFe Methodologies</strong>: We use Agile and SAFe methodologies to adapt to changing requirements and deliver value incrementally.</p></li>
+<li><p><strong>Rigorous Quality Assurance</strong>: Our rigorous quality assurance processes ensure that our software solutions meet the highest quality standards.</p></li>
+<li><p><strong>Customer Satisfaction</strong>: We prioritize customer satisfaction and foster strong relationships with stakeholders across all departments.</p></li>
+</ul>
+</div></details>
+<details class="svc"><summary>Data &amp; AI services page</summary><div class="pg"><p><strong>Overview</strong>: Harness the power of data and AI with ITWorx. Our advanced solutions transform data into actionable insights, driving more intelligent decisions and innovation.</p>
+<p><strong>Capabilities</strong>:</p>
+<ul>
+<li><p><strong>Advanced Analytics</strong>: Our advanced analytics services provide in-depth data analysis for strategic insights. We use cutting-edge tools and techniques to analyze large datasets, uncovering patterns and trends that inform decision-making.</p></li>
+<li><p><strong>Chatbots &amp; Machine Learning</strong>: We develop intelligent and machine learning solutions that automate customer interactions and improve operational efficiency. Our solutions are designed to learn and adapt over time, providing increasingly accurate and relevant responses.</p></li>
+<li><p><strong>Generative AI</strong>: Our generative AI services leverage the latest advancements in artificial intelligence to create innovative solutions for creative and operational needs. Our AI solutions drive efficiency and innovation from content generation to predictive modeling.</p></li>
+<li><p><strong>Data Engineering</strong>: Our data engineering services ensure robust data architecture and management. We design and implement data pipelines that facilitate the efficient collection, storage, and processing of large volumes of data.</p></li>
+</ul>
+<p><strong>Why Choose ITWorx?</strong>:</p>
+<ul>
+<li><p><strong>Expertise in AI Technologies</strong>: We have extensive expertise in the latest AI technologies, ensuring our solutions are cutting-edge and effective.</p></li>
+<li><p><strong>Tailored Solutions</strong>: We tailor our solutions to meet the specific needs of your business, ensuring maximum impact and value.</p></li>
+<li><p><strong>High-Quality Results</strong>: We are committed to delivering high-quality, impactful results that drive business success.</p></li>
+</ul>
+</div></details>
+<details class="svc"><summary>IT Infrastructure services page</summary><div class="pg"><p><strong>Overview</strong>: ITWorx provides comprehensive IT infrastructure services, ensuring your systems are secure, scalable, and efficient.</p>
+<p><strong>Capabilities</strong>:</p>
+<ul>
+<li><p><strong>Advanced Infrastructure</strong>: We offer state-of-the-art infrastructure solutions that support your business operations. Our services include network design and implementation, server management, and IT infrastructure optimization.</p></li>
+<li><p><strong>Cloud Services</strong>: Our cloud services provide seamless integration and management of cloud-based solutions. We help you migrate to the cloud, manage your infrastructure, and ensure optimal performance and security.</p></li>
+<li><p><strong>Data Estate Management and Administration</strong>: We provide efficient data estate management and administration services, ensuring your data is securely stored, easily accessible, and well-organized. Our services include data backup, recovery, and archiving.</p></li>
+<li><p><strong>Cybersecurity Services</strong>: Our cybersecurity services protect your assets from threats and vulnerabilities. We offer comprehensive security solutions, including threat detection and response, vulnerability assessments, and security policy development.</p></li>
+</ul>
+<p><strong>Why Choose ITWorx?</strong>:</p>
+<ul>
+<li><p><strong>Proven Track Record</strong>: We have a proven track record in infrastructure management, ensuring your systems are reliable and efficient.</p></li>
+<li><p><strong>Scalable Solutions</strong>: Our solutions are scalable to match your business growth, ensuring your infrastructure can support your evolving needs.</p></li>
+<li><p><strong>Focus on Security</strong>: We prioritize security, ensuring your systems and data are protected from threats.</p></li>
+</ul>
+</div></details>
+<details class="svc"><summary>Operational Excellence services page</summary><div class="pg"><p><strong>Overview</strong>: Achieve operational excellence with ITWorx. Our services ensure your projects are managed efficiently and delivered successfully.</p>
+<p><strong>Capabilities</strong>:</p>
+<ul>
+<li><p><strong>PMO (Project Management Office)</strong>: Our PMO services provide expert project management for successful outcomes. We use best practices and proven methodologies to ensure your projects are delivered on time, within budget, and to the highest standards.</p></li>
+<li><p><strong>Automated Testing</strong>: Our automated testing services ensure software quality and reliability. We use advanced testing tools and techniques to identify and resolve issues early in the development process, reducing the risk of defects and improving overall quality.</p></li>
+<li><p><strong>DevOps &amp; DevSecOps</strong>: Our DevOps and DevSecOps services streamline development and security processes, ensuring efficient and secure software delivery. We integrate development, operations, and security practices to enhance collaboration, reduce time-to-market, and improve security.</p></li>
+</ul>
+<p><strong>Why Choose ITWorx?</strong>:</p>
+<ul>
+<li><p><strong>Efficient Resource Management</strong>: We manage resources efficiently, ensuring your projects are delivered on time and within budget.</p></li>
+<li><p><strong>Industry Best Practices</strong>: We adhere to industry best practices, ensuring our services meet the highest standards of quality and efficiency.</p></li>
+<li><p><strong>Comprehensive Support</strong>: We provide comprehensive support for your operations, ensuring your projects are successful and your systems are reliable.</p></li>
+</ul>
+</div></details>
+<details class="svc"><summary>Enterprise Platforms services page</summary><div class="pg"><p><strong>Overview</strong>: Empower your business with ITWorx's enterprise platform solutions. We provide robust tools and frameworks to enhance your business processes.</p>
+<p><strong>Capabilities</strong>:</p>
+<ul>
+<li><p><strong>Dynamics 365 &amp; Power Platform</strong>: Our Dynamics 365 and Power Platform services provide integrated solutions for business management. We help you implement and customize these platforms to meet your needs, ensuring seamless integration and optimal performance.</p></li>
+<li><p><strong>Enterprise Architecture</strong>: Our enterprise architecture services provide strategic planning and implementation of IT systems. We design and implement architectures that support your business goals, ensuring your IT systems are aligned with your strategic objectives.</p></li>
+<li><p><strong>Business Process Automation</strong>: Our business process automation services streamline operations for efficiency. We use advanced tools and techniques to automate repetitive tasks, reducing manual effort and improving overall productivity.</p></li>
+</ul>
+<p><strong>Why Choose ITWorx?</strong>:</p>
+<ul>
+<li><p><strong>Expertise in Enterprise Solutions</strong>: We have extensive expertise in enterprise solutions, ensuring our services are effective and impactful.</p></li>
+<li><p><strong>Focus on Value and Efficiency</strong>: We deliver value and efficiency, ensuring our solutions drive business success.</p></li>
+<li><p><strong>Strong Customer Support</strong>: We provide strong customer support, ensuring your needs are met and your systems are reliable.</p></li>
+</ul>
+</div></details>
+</div>
+    <div class="opt" id="opt2"><h3>Option 2: lead with benefits</h3><p class="how">Shorter, scannable copy built around capabilities, key benefits and proof points.</p><article class="page" id="opt2-home"><div class="chrome"><span></span><span></span><span></span><em>Homepage</em></div><div class="pg"><p class="pg-h1">ITWorx: Your Trusted Partner for AI, Digital Transformation, and Cloud</p><p>At ITWorx, we specialize in delivering <strong>cutting-edge, AI-driven solutions</strong> for enterprises and governments:</p>
+<ul>
+<li><p><strong>Software Development</strong> – Scalable applications, content management, UX/UI design, and mobile solutions.</p></li>
+<li><p><strong>Data &amp; AI</strong> – Advanced analytics, chatbots, generative AI, and data engineering.</p></li>
+<li><p><strong>IT Infrastructure</strong> – Cloud services, cybersecurity, and data estate management.</p></li>
+<li><p><strong>Operational Excellence</strong> – PMO, automated testing, DevOps, and DevSecOps.</p></li>
+<li><p><strong>Enterprise Platforms</strong> – Microsoft Dynamics 365, Power Platform, and business automation.</p></li>
+</ul>
+</div></article>
+<details class="svc"><summary>Software Development services page</summary><div class="pg"><p><strong>Overview:</strong> In a world where digital transformation is key to staying competitive, ITWorx delivers <strong>innovative, scalable, and secure software solutions</strong> tailored to enterprises and governments. We harness <strong>AI, automation, and cloud computing</strong> to build software that enhances operational efficiency, streamlines processes, and drives digital growth.</p>
+<p class="h">Capabilities</p>
+<p><strong>Custom Application Development</strong> – Scalable, high-performance web and enterprise applications.<br />
+<strong>Content Management Systems (CMS)</strong> – AI-powered solutions for seamless content workflows.<br />
+<strong>User Experience (UX) &amp; Interface (UI) Design</strong> – Intuitive, conversion-focused designs.<br />
+<strong>Mobile Solutions</strong> – Secure, cross-platform mobile applications for business growth.</p>
+<p class="h">Key Benefits</p>
+<p><strong>Scalable &amp; Future-Proof</strong> – Built for growth and adaptability.<br />
+<strong>AI-Driven Optimization</strong> – Enhancing performance and automation.<br />
+<strong>Seamless API Integration</strong> – Connecting third-party tools effortlessly.<br />
+<strong>Agile &amp; SAFe Frameworks</strong> – Faster deployment, better outcomes.</p>
+<p class="h">Why Choose ITWorx?</p>
+<p><strong>Enterprise Expertise</strong> – Decades of experience in large-scale digital solutions.<br />
+<strong>Security &amp; Compliance</strong> – Cybersecurity-first development. <strong>Customer-Centric Approach</strong> – UX-driven innovation.<br />
+<strong>Comprehensive Lifecycle Support</strong> – From ideation to post-launch.</p>
+</div></details>
+<details class="svc"><summary>Data &amp; AI services page</summary><div class="pg"><p><strong>Overview:</strong> Transform data into <strong>actionable insights</strong> with ITWorx’s <strong>AI-driven analytics, machine learning models, and intelligent automation</strong>. Our solutions empower organizations to <strong>optimize decision-making, enhance customer interactions, and improve operational efficiency</strong>.</p>
+<p class="h">Capabilities</p>
+<p><strong>Advanced Analytics</strong> – AI-powered data insights for smarter business strategies.<br />
+<strong>Chatbots &amp; Machine Learning</strong> – Intelligent automation for enhanced customer experiences.<br />
+<strong>Generative AI Solutions</strong> – AI-driven content creation, automation, and prediction models.<br />
+<strong>Data Engineering</strong> – Scalable architecture for seamless data integration and processing.</p>
+<p class="h">Key Benefits</p>
+<p><strong>Real-Time Insights</strong> – Actionable intelligence for data-driven decision-making.<br />
+<strong>AI-Powered Automation</strong> – Reducing costs and improving operational efficiency.<br />
+<strong>Custom AI Models</strong> – Tailored solutions for industry-specific challenges.<br />
+<strong>Seamless Cloud Integration</strong> – Scalable and secure data solutions.</p>
+<p class="h">Why Choose ITWorx?</p>
+<p><strong>Cutting-Edge AI &amp; ML Expertise</strong> – Leveraging the latest in AI innovation.<br />
+<strong>Industry-Specific Solutions</strong> – Custom AI strategies for different sectors.<br />
+<strong>Data Security &amp; Compliance</strong> – Ensuring regulatory adherence and protection.<br />
+<strong>Scalable AI Frameworks</strong> – Future-proofed for evolving business needs.</p>
+</div></details>
+<details class="svc"><summary>IT Infrastructure services page</summary><div class="pg"><p><strong>Overview:</strong> A robust IT infrastructure is the backbone of <strong>business efficiency, security, and scalability</strong>. ITWorx provides <strong>cloud-based, AI-optimized, and security-first</strong> infrastructure services to help enterprises build resilient and future-ready IT environments.</p>
+<p class="h">Capabilities</p>
+<p><strong>Advanced IT Infrastructure</strong> – Scalable networks, optimized server management, and high-performance IT environments. <strong>Cloud Services</strong> – Seamless cloud migration, multi-cloud management, and cost optimization.<br />
+<strong>Data Estate Management &amp; Administration</strong> – Secure data storage, retrieval, and compliance.<br />
+<strong>Cybersecurity Services</strong> – Comprehensive threat detection, vulnerability management, and cyber defense strategies.</p>
+<p class="h">Key Benefits</p>
+<p><strong>Scalable &amp; Resilient</strong> – Built for high availability and performance.<br />
+<strong>AI-Optimized IT Management</strong> – Intelligent automation for enhanced efficiency.<br />
+<strong>Cost-Effective Cloud Solutions</strong> – Reducing infrastructure overheads.<br />
+<strong>Enterprise-Grade Security</strong> – Protecting data, applications, and networks.</p>
+<p class="h">Why Choose ITWorx?</p>
+<p><strong>Proven Expertise in Enterprise IT</strong> – Decades of infrastructure optimization experience.<br />
+<strong>Security-First Approach</strong> – Compliance with global cybersecurity standards.<br />
+2<strong>4/7 IT Monitoring &amp; Support</strong> – Ensuring system uptime and reliability.<br />
+<strong>Seamless Cloud Transition</strong> – Expert guidance for cloud adoption.</p>
+</div></details>
+<details class="svc"><summary>Operational Excellence services page</summary><div class="pg"><p><strong>Overview:</strong> Maximize operational efficiency with <strong>ITWorx’s streamlined project management, automated testing, and DevOps strategies</strong>. We help businesses accelerate software delivery, enhance quality, and drive continuous innovation.</p>
+<p class="h">Capabilities</p>
+<p><strong>Project Management Office (PMO)</strong> – Strategic execution for high-impact projects.</p>
+<p><strong>Automated Testing</strong> – AI-driven test automation for software reliability.</p>
+<p><strong>DevOps &amp; DevSecOps</strong> – Secure, continuous integration and deployment (CI/CD).</p>
+<p class="h">Key Benefits</p>
+<p><strong>Improved Project Efficiency</strong> – Agile execution for faster, risk-free deployments.<br />
+<strong>Quality-First Approach</strong> – Automated testing to prevent issues before launch.<br />
+<strong>AI-Powered DevOps Pipelines</strong> – Enhancing security and software reliability.<br />
+<strong>Reduced Time-to-Market</strong> – Accelerating product releases.</p>
+<p class="h">Why Choose ITWorx?</p>
+<p><strong>Proven DevOps Expertise</strong> – Optimizing development and deployment workflows.<br />
+<strong>Enterprise-Grade Testing Solutions</strong> – Ensuring software quality at scale.<br />
+<strong>End-to-End Project Governance</strong> – Seamless execution of IT projects.<br />
+<strong>Security-Driven Development</strong> – Embedding security within DevOps practices.</p>
+</div></details>
+<details class="svc"><summary>Enterprise Platforms services page</summary><div class="pg"><p class="h">Overview</p>
+<p>ITWorx enables organizations to <strong>leverage powerful enterprise platforms</strong> like <strong>Microsoft Dynamics 365 and Power Platform</strong> to automate processes, enhance collaboration, and drive digital transformation.</p>
+<p class="h">Capabilities</p>
+<p><strong>Microsoft Dynamics 365 &amp; Power Platform</strong> – Custom CRM, ERP, and workflow automation.<br />
+<strong>Enterprise Architecture</strong> – Scalable, future-ready IT frameworks.<br />
+<strong>Business Process Automation</strong> – AI-driven automation for increased efficiency.</p>
+<p class="h">Key Benefits</p>
+<p><strong>End-to-End Business Automation</strong> – AI-enhanced workflows and integrations.<br />
+<strong>Data-Driven Decision-Making</strong> – Actionable insights powered by AI analytics. <strong>Cloud-Based Scalability</strong> – Future-proof enterprise IT ecosystems.<br />
+<strong>Seamless Integration with Existing Systems</strong> – Ensuring business continuity.</p>
+<p class="h">Why Choose ITWorx?</p>
+<p><strong>Certified Microsoft Partner</strong> – Expertise in Microsoft enterprise solutions.<br />
+<strong>Scalable Enterprise Architecture</strong> – Designed for long-term growth.<br />
+<strong>Process Optimization Experts</strong> – Streamlining operations for maximum efficiency.<br />
+<strong>Enterprise Security &amp; Compliance</strong> – Ensuring regulatory adherence.</p>
+</div></details>
+</div>
+  </div>
+</div></section>
+
+<footer class="foot"><div class="inner">
+  <p>Written by Rana Elhawary for ITWorx between 2022 and 2025. Shown here as writing samples.</p>
+  <a href="index.html">Back to portfolio</a><a href="case-studies.html">ITWorx case studies</a><a href="mailto:rana.elhawary@gmail.com">rana.elhawary@gmail.com</a>
+</div></footer>
+</body>
+</html>
