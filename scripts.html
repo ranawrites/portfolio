@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rana Elhawary · Video Scripts</title>
+<meta name="color-scheme" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--crimson:#8B0000;--crimson-mid:#A01020;--crimson-lt:#C8102E;--pink:#E8185A;--orange:#FF5722;--cream:#FDF6EC;--cream-dark:#F0E8D8;--ink:#1A0A08;--ink-mid:#3D1C14;--warm-gray:#8C7B74;--serif:'Roboto Serif',Georgia,serif;--sans:'Poppins',sans-serif}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);font-size:15px;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.cover{background:var(--crimson);padding:72px 60px 64px;position:relative;overflow:hidden}
+.cover::before{content:'';position:absolute;top:-80px;right:-80px;width:360px;height:360px;border-radius:50%;background:var(--crimson-mid);opacity:.5}
+.cover::after{content:'';position:absolute;bottom:40px;right:60px;width:180px;height:4px;background:var(--orange);transform:rotate(-2deg)}
+.cover-inner{max-width:1100px;margin:0 auto;position:relative;z-index:2}
+.cover-tag{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:20px;display:block}
+.cover-name{font-family:var(--serif);font-size:clamp(44px,6.5vw,80px);font-weight:900;color:var(--cream);line-height:.95;letter-spacing:-2px;margin-bottom:24px}
+.cover-name span{color:var(--pink);display:block}
+.cover-role{font-size:17px;font-weight:300;color:rgba(253,246,236,.78);max-width:680px;margin-bottom:28px}
+.cover-links{display:flex;gap:28px;flex-wrap:wrap}
+.cover-link{font-size:13px;font-weight:500;color:var(--cream);border-bottom:1px solid rgba(253,246,236,.3);padding-bottom:2px}
+.cover-link:hover{border-color:var(--pink)}
+.wrap{max-width:1100px;margin:0 auto;padding:72px 60px}
+.bg-cream{background:var(--cream)} .bg-alt{background:#FAF0E2}
+.sec-num{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--pink);margin-bottom:8px;display:block}
+.sec-title{font-family:var(--serif);font-size:clamp(30px,4vw,48px);font-weight:900;line-height:1.05;letter-spacing:-1px;color:var(--ink);margin-bottom:12px}
+.sec-sub{font-size:15px;font-weight:300;color:var(--warm-gray);max-width:720px;margin-bottom:40px}
+.slash{width:56px;height:4px;background:var(--orange);transform:rotate(-2deg);margin-bottom:32px}
+.page-break{height:1px;background:linear-gradient(to right,transparent,var(--orange),transparent)}
+.index{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.icard{display:block;background:var(--cream-dark);border-top:4px solid var(--pink);padding:24px 22px;transition:transform .15s}
+.icard:hover{transform:translateY(-3px)}
+.icard-num{display:block;font-family:var(--serif);font-size:28px;font-weight:900;color:var(--pink);line-height:1;margin-bottom:12px}
+.icard-tag{display:block;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--crimson-lt);margin-bottom:8px}
+.icard-title{display:block;font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);line-height:1.3;margin-bottom:8px}
+.icard-desc{display:block;font-size:13px;color:var(--warm-gray);line-height:1.6;margin-bottom:12px;font-style:italic}
+.icard-len{display:inline-block;background:var(--crimson);color:var(--cream);font-size:10px;font-weight:600;padding:3px 10px;border-radius:99px}
+.meta{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-bottom:28px}
+.meta-item{border-left:3px solid var(--pink);padding-left:14px}
+.meta-label{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);margin-bottom:4px}
+.meta-text{font-size:13px;color:var(--ink-mid);line-height:1.55}
+.why{background:var(--crimson);padding:22px 26px;margin-bottom:32px}
+.why-label{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:8px}
+.why ul{list-style:none}
+.why li{font-size:14px;color:var(--cream);line-height:1.6;padding-left:18px;position:relative;margin-bottom:6px}
+.why li::before{content:'';position:absolute;left:0;top:10px;width:8px;height:2px;background:var(--pink)}
+.tbl-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
+th{background:var(--ink);color:var(--cream);font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-align:left;padding:12px 16px}
+td{padding:16px;vertical-align:top;border-bottom:1px solid var(--cream-dark)}
+tbody tr:nth-child(even) td{background:#FFFBF5}
+.c-time{width:96px;font-family:var(--serif);font-weight:700;color:var(--crimson-lt);font-size:13px;white-space:nowrap}
+.c-say{width:52%}
+.c-say .dir{display:block;font-size:12px;font-style:italic;color:var(--warm-gray);margin-bottom:6px}
+.c-say p{font-family:var(--serif);font-size:15px;line-height:1.65;color:var(--ink);margin-bottom:8px}
+.c-say p:last-child{margin-bottom:0}
+.c-vis{font-size:13px;color:var(--ink-mid);line-height:1.6;border-left:3px solid var(--orange);background-clip:padding-box}
+.back{display:inline-block;margin-top:22px;font-size:12px;font-weight:600;color:var(--crimson-lt);letter-spacing:.04em}
+.footer{background:var(--ink);padding:56px 60px;text-align:center}
+.footer-name{font-family:var(--serif);font-size:32px;font-weight:900;color:var(--cream);margin-bottom:8px}
+.footer-sub{font-size:14px;color:var(--warm-gray);margin-bottom:28px}
+.footer-links{display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+.footer-link{font-size:13px;font-weight:500;color:var(--orange)}
+@media(max-width:680px){.cover,.wrap,.footer{padding:40px 22px}.c-say{width:auto}td{padding:12px}}
+@media print{.cover::before,.cover::after,.back{display:none} section{break-before:page} tr{break-inside:avoid}}
+</style>
+</head>
+<body id="top">
+<header class="cover"><div class="cover-inner">
+  <span class="cover-tag">Writing Samples · Video Scripts</span>
+  <div class="cover-name">Rana<span>Elhawary</span></div>
+  <p class="cover-role">Three talking-to-camera scripts with delivery notes, timings and B-roll direction.</p>
+  <div class="cover-links">
+    <a class="cover-link" href="https://ranawrites.github.io/portfolio/">Full portfolio</a>
+    <a class="cover-link" href="mailto:rana.elhawary@gmail.com">rana.elhawary@gmail.com</a>
+    <a class="cover-link" href="https://www.linkedin.com/in/ranaelhawary" target="_blank">LinkedIn</a>
+  </div>
+</div></header>
+<section class="bg-cream"><div class="wrap">
+  <span class="sec-num">Overview</span>
+  <h2 class="sec-title">Scripts for the camera,<br>written to be said out loud.</h2>
+  <div class="slash"></div>
+  <p class="sec-sub">Talking-to-camera scripts I wrote for a go-to-market colleague&#x27;s personal-brand video series on LinkedIn. Each one turns data or an industry trend into a human story with a clear business stake, keeps product pitching out of the script, and closes on a soft call to action. The first two are built on an original survey of 1,000+ mobile app users; the third is built on research into the live-shopping market.</p>
+  <div class="index"><a class="icard" href="#the-15-percent"><span class="icard-num">01</span><span class="icard-tag">Research-led · Data story</span><span class="icard-title">The 15% You Never Hear From</span><span class="icard-desc">The most expensive customer is the one who never complains</span><span class="icard-len">About 1:49 · to camera</span></a><a class="icard" href="#ghosted"><span class="icard-num">02</span><span class="icard-tag">Research-led · Pattern-interrupt hook</span><span class="icard-title">Ghosted</span><span class="icard-desc">Opens as if it&#x27;s about dating, then pivots to users who silently delete your app</span><span class="icard-len">About 1:52 · to camera</span></a><a class="icard" href="#auction-that-froze"><span class="icard-num">03</span><span class="icard-tag">Industry trend · Research-backed</span><span class="icard-title">The Auction That Froze</span><span class="icard-desc">QVC had a good run. Your teenager reinvented it.</span><span class="icard-len">About 2:04 · to camera</span></a></div>
+</div></section>
+<div class="page-break"></div>
+
+<section class="bg-cream" id="the-15-percent"><div class="wrap">
+  <span class="sec-num">Script 01 · Research-led · Data story</span>
+  <h2 class="sec-title">The 15% You Never Hear From</h2>
+  <div class="slash"></div>
+  <div class="meta">
+    <div class="meta-item"><div class="meta-label">Length</div><div class="meta-text">About 1:49 at a natural pace, to camera</div></div>
+    <div class="meta-item"><div class="meta-label">Audience</div><div class="meta-text">Product, engineering and business leaders at consumer app companies</div></div>
+    <div class="meta-item"><div class="meta-label">Goal</div><div class="meta-text">Reframe survey data as a revenue story and drive viewers to the full report</div></div>
+    <div class="meta-item"><div class="meta-label">Hook</div><div class="meta-text">The most expensive customer is the one who never complains</div></div>
+  </div>
+  <div class="why"><div class="why-label">Why it works</div><ul><li>The opening line reframes a data report as a human story before a single statistic appears.</li><li>Every number is tied to a business or customer consequence, never left as a raw figure.</li><li>The close is soft and personal, pointing to the report without sounding like a pitch.</li></ul></div>
+  <div class="tbl-wrap"><table><thead><tr><th>Time</th><th>Spoken script and delivery</th><th>Visuals and B-roll</th></tr></thead><tbody><tr><td class="c-time">0:00–0:08</td><td class="c-say"><span class="dir">[Open. Direct to camera, relaxed.]</span><p>Okay, I want to tell you about the most expensive customer you have. It&#x27;s the one who never complains.</p></td><td class="c-vis">Tight on the speaker, no cutaways. On-screen text: &quot;Your most expensive customer?&quot;</td></tr><tr><td class="c-time">0:08–0:26</td><td class="c-say"><span class="dir">[Beat.]</span><p>We just pulled data from over a thousand mobile users, and one number stopped me cold. 15% of people will delete your app after a single crash. Not two, not three. One. They don&#x27;t email support, they don&#x27;t leave a review, they just leave. And you never find out why.</p></td><td class="c-vis">Quick flick through the report pages. Big on-screen &quot;15%&quot;. A phone home screen where an app icon wiggles, then disappears.</td></tr><tr><td class="c-time">0:26–0:50</td><td class="c-say"><span class="dir">[Slightly leaning in. This is the &quot;so what&quot;.]</span><p>Here&#x27;s what makes that scary from a business side. More than half of users abandoned a purchase during a big sale, Black Friday, a launch, your highest traffic day of the year, because the app was slow or crashed. That&#x27;s not a bug ticket. That&#x27;s revenue walking out the door at the exact moment you spent the most to get them there.</p></td><td class="c-vis">Sale banner, a full cart, then a loading spinner that never resolves; the cart empties. On-screen text: &quot;Over half abandoned a purchase.&quot;</td></tr><tr><td class="c-time">0:50–1:06</td><td class="c-say"><span class="dir">[Natural, a little wry.]</span><p>And people are not calm about it. Almost 64% admit they&#x27;ve literally cursed or yelled at an app. So this idea that a crash is a quiet little technical thing? It&#x27;s not. It&#x27;s an emotional event, and it&#x27;s attached to your brand now.</p></td><td class="c-vis">Someone glaring at their phone, then putting it down hard. On-screen text: &quot;64% have cursed at an app.&quot;</td></tr><tr><td class="c-time">1:06–1:25</td><td class="c-say"><span class="dir">[Shift to the real point, warmer.]</span><p>The part I actually love, though, is the flip side. 83% of people said outstanding performance improves how they see the brand. So reliability isn&#x27;t just damage control. It&#x27;s one of the few things that quietly builds trust every single time someone opens your app and it just works.</p></td><td class="c-vis">A smooth, satisfying app flow: tap, load, checkout confirmed. On-screen text: &quot;83%&quot;.</td></tr><tr><td class="c-time">1:25–1:49</td><td class="c-say"><span class="dir">[Close. Direct, personal.]</span><p>The old model was: wait for someone to report a problem, then fix it. But your best customers don&#x27;t report problems. They just disappear. So the whole game now is seeing what they feel before they churn, not after.</p><p>That&#x27;s the shift I think about a lot. Happy to go deeper on the data if it&#x27;s useful, it&#x27;s all in the report, link&#x27;s below.</p></td><td class="c-vis">Back to camera for the close. End card: report cover and a link prompt. Hold 2 seconds.</td></tr></tbody></table></div>
+  <a class="back" href="#top">Back to all scripts ↑</a>
+</div></section><div class="page-break"></div>
+<section class="bg-alt" id="ghosted"><div class="wrap">
+  <span class="sec-num">Script 02 · Research-led · Pattern-interrupt hook</span>
+  <h2 class="sec-title">Ghosted</h2>
+  <div class="slash"></div>
+  <div class="meta">
+    <div class="meta-item"><div class="meta-label">Length</div><div class="meta-text">About 1:52 at a natural pace, to camera</div></div>
+    <div class="meta-item"><div class="meta-label">Audience</div><div class="meta-text">Product, engineering and business leaders at consumer app companies</div></div>
+    <div class="meta-item"><div class="meta-label">Goal</div><div class="meta-text">Stop the scroll with a familiar dating metaphor, then turn the same survey data into a sharper, more playful story</div></div>
+    <div class="meta-item"><div class="meta-label">Hook</div><div class="meta-text">Opens as if it&#x27;s about dating, then pivots to users who silently delete your app</div></div>
+  </div>
+  <div class="why"><div class="why-label">Why it works</div><ul><li>The bait-and-switch opening borrows a feeling everyone knows, which earns the first three seconds.</li><li>The metaphor carries the whole script, from silent churn to &quot;reading the room&quot; before users leave.</li><li>Same data as script 01, told in a different voice: proof that one dataset can feed several formats.</li></ul></div>
+  <div class="tbl-wrap"><table><thead><tr><th>Time</th><th>Spoken script and delivery</th><th>Visuals and B-roll</th></tr></thead><tbody><tr><td class="c-time">0:00–0:02</td><td class="c-say"><span class="dir">[Open. Straight to camera. Casual, like you&#x27;re about to spill.]</span><p>Let&#x27;s talk about ghosting.</p></td><td class="c-vis">Dating-app style chat: a &quot;typing…&quot; bubble appears, then vanishes. Message marked &quot;Seen&quot;, no reply.</td></tr><tr><td class="c-time">0:02–0:20</td><td class="c-say"><span class="dir">[Beat. Little smirk.]</span><p>Not that kind. Though, honestly… same energy.</p><p>I&#x27;m talking about the person who deleted your app this morning and didn&#x27;t say a word. No feedback, no one-star review, no &quot;it&#x27;s not you, it&#x27;s me.&quot; They just left. Climbed out the metaphorical bathroom window and never looked back.</p></td><td class="c-vis">An app icon on a home screen, long-pressed and deleted. Empty review screen with zero stars.</td></tr><tr><td class="c-time">0:20–0:39</td><td class="c-say"><span class="dir">[The turn. Lean in.]</span><p>And here&#x27;s the humbling part. It took exactly one crash. Not three, not a pattern, not a cry for help. One. 15% of users are gone after a single stumble, and they will never, ever tell you what happened. You&#x27;ll just watch the number quietly drop and blame the market.</p></td><td class="c-vis">Big on-screen &quot;15%&quot;. A simple line chart quietly sloping down.</td></tr><tr><td class="c-time">0:39–0:59</td><td class="c-say"><span class="dir">[Lower the voice, like you&#x27;re sharing gossip.]</span><p>It gets worse. And, honestly, better, because this is where it gets interesting. Over half of people abandoned a purchase during a major sale because the app crashed or crawled. Read that again. Your biggest revenue day. The one you spent a fortune driving traffic to. And the app fainted at the register.</p></td><td class="c-vis">Sale banner and countdown, then a frozen checkout screen. On-screen text: &quot;Your biggest revenue day.&quot;</td></tr><tr><td class="c-time">0:59–1:14</td><td class="c-say"><span class="dir">[Wave it off, amused.]</span><p>And don&#x27;t picture someone politely sighing about it. Nearly two-thirds of users admit they&#x27;ve cursed. Out loud. At an app. So no, a crash is not a quiet little technical footnote. It&#x27;s a scene. And your brand&#x27;s name is on it.</p></td><td class="c-vis">Quick reaction cut: someone exasperated at their phone. On-screen text: &quot;Nearly 2 in 3 have cursed at an app.&quot;</td></tr><tr><td class="c-time">1:14–1:33</td><td class="c-say"><span class="dir">[Pause. Shift. This is the real turn.]</span><p>But here&#x27;s the line I can&#x27;t stop thinking about. 83% of people said that when an app just works, beautifully, invisibly, it makes them trust the entire brand more. So reliability isn&#x27;t the boring insurance policy everyone treats it as. It&#x27;s seduction. It&#x27;s the quietest flex there is.</p></td><td class="c-vis">A smooth, effortless app flow. On-screen text: &quot;83% trust the brand more.&quot;</td></tr><tr><td class="c-time">1:33–1:52</td><td class="c-say"><span class="dir">[Close. Slower. Direct.]</span><p>The old way was to wait for the complaint, then go fix it. But your best customers don&#x27;t complain. They ghost. So the whole game now is reading the room before they reach for the door.</p><p>Anyway. Full data&#x27;s in the report below, if you&#x27;d like to feel a little exposed too.</p></td><td class="c-vis">Back to camera, tighter framing. End card: report cover and link prompt. End on a slight smirk.</td></tr></tbody></table></div>
+  <a class="back" href="#top">Back to all scripts ↑</a>
+</div></section><div class="page-break"></div>
+<section class="bg-cream" id="auction-that-froze"><div class="wrap">
+  <span class="sec-num">Script 03 · Industry trend · Research-backed</span>
+  <h2 class="sec-title">The Auction That Froze</h2>
+  <div class="slash"></div>
+  <div class="meta">
+    <div class="meta-item"><div class="meta-label">Length</div><div class="meta-text">About 2:04 at a natural pace, to camera</div></div>
+    <div class="meta-item"><div class="meta-label">Audience</div><div class="meta-text">Product and engineering leaders at live-commerce and marketplace apps</div></div>
+    <div class="meta-item"><div class="meta-label">Goal</div><div class="meta-text">Turn the rise of live shopping into a business-risk story, without a product pitch</div></div>
+    <div class="meta-item"><div class="meta-label">Hook</div><div class="meta-text">QVC had a good run. Your teenager reinvented it.</div></div>
+  </div>
+  <div class="why"><div class="why-label">Why it works</div><ul><li>Researched the live-shopping market first (how live auctions work, time spent in app, sales volume) and built the story on it.</li><li>The QVC-to-teenager opener flatters the old format, then yanks it into the present.</li><li>Explains a technical idea simply: a freeze is not a crash, so it never appears in crash reports, yet it still loses the sale.</li></ul></div>
+  <div class="tbl-wrap"><table><thead><tr><th>Time</th><th>Spoken script and delivery</th><th>Visuals and B-roll</th></tr></thead><tbody><tr><td class="c-time">0:00–0:12</td><td class="c-say"><span class="dir">[Open. Straight to camera. Knowing little smile.]</span><p>So QVC had a good run. Forty years of a man in a blazer holding up a cubic zirconia ring going &quot;we only have four left, folks.&quot; And we all felt something.</p></td><td class="c-vis">Retro shopping-channel look: grainy 4:3 frame, a jewellery close-up and an &quot;Only 4 left!&quot; ticker. Cut back to camera on &quot;we all felt something.&quot;</td></tr><tr><td class="c-time">0:12–0:30</td><td class="c-say"><span class="dir">[Beat. Lean in.]</span><p>Well. Your teenager reinvented it. Except now it&#x27;s live, it&#x27;s on a phone, the &quot;four left&quot; is a real auction ticking down in seconds, and the person selling isn&#x27;t a man in a blazer, it&#x27;s a 24-year-old moving eight billion dollars in sneakers and Labubus from their bedroom.</p></td><td class="c-vis">Vertical screen recording of a live auction: host on camera, chat scrolling, countdown timer. On-screen text: &quot;$8B+ in live sales.&quot;</td></tr><tr><td class="c-time">0:30–0:44</td><td class="c-say"><span class="dir">[Amused, matter-of-fact.]</span><p>Live shopping is not coming. It&#x27;s here. People spend, and I want you to sit with this, ninety-five minutes a day inside these apps. Bidding, chatting, watching. That&#x27;s not a shopping trip. That&#x27;s a relationship.</p></td><td class="c-vis">Quick cuts of thumbs tapping &quot;bid&quot; and hearts floating up a live chat. On-screen text: &quot;95 minutes a day.&quot;</td></tr><tr><td class="c-time">0:44–0:59</td><td class="c-say"><span class="dir">[Shift. Lower the voice. This is the turn.]</span><p>Which brings me to the most expensive three seconds in that entire business. The auction is live. The timer&#x27;s at &quot;going once.&quot; Hundreds of people are hammering the bid button at the exact same moment. And the app… freezes.</p></td><td class="c-vis">Slow push-in on a phone: timer at 0:03, then 0:02. Sound drops out on &quot;freezes&quot; and the frame holds still for one beat.</td></tr><tr><td class="c-time">0:59–1:19</td><td class="c-say"><span class="dir">[Pause. Let it land.]</span><p>Not crashes dramatically. Just… hesitates. A frozen frame. A gesture that doesn&#x27;t register. And in a live auction, there is no &quot;refresh and try again.&quot; The moment is gone, the sale is gone, and the buyer who spent ninety minutes with you every night? They just watched you fumble the one second that mattered.</p></td><td class="c-vis">Frozen screen with a stuck spinner; a thumb tapping &quot;bid&quot; and nothing happening. Cut to &quot;Auction ended&quot; on screen.</td></tr><tr><td class="c-time">1:19–1:38</td><td class="c-say"><span class="dir">[Sit up. Direct now.]</span><p>Here&#x27;s the part nobody wants to hear. That freeze won&#x27;t show up in your crash reports. There was no crash. The app didn&#x27;t die. It just quietly failed the person at checkout, and you&#x27;ll never see it, because they won&#x27;t file a ticket. They&#x27;ll just bid somewhere else tomorrow.</p></td><td class="c-vis">Simple graphic: a crash dashboard showing &quot;0 crashes&quot; in green, split-screen with the frozen auction. On-screen text: &quot;No crash. Still a failure.&quot;</td></tr><tr><td class="c-time">1:38–2:00</td><td class="c-say"><span class="dir">[Close. Slow. A little sly.]</span><p>The whole live commerce model is built on one fragile promise: that the moment works. Every single time. Under load, on their exact phone, at &quot;going once.&quot;</p><p>So the real question isn&#x27;t whether people love live shopping. They clearly, obsessively do.</p><p>It&#x27;s whether you can actually see the moment it lets them down. Because right now, most of you can&#x27;t.</p></td><td class="c-vis">Back to camera, tighter framing, minimal cutaways. On-screen text on the final line: &quot;Can you see it?&quot;</td></tr><tr><td class="c-time">2:00–2:04</td><td class="c-say"><span class="dir">[End. Slight smirk.]</span><p>Anyway. I have thoughts. And receipts. Link&#x27;s below.</p></td><td class="c-vis">End card: speaker&#x27;s name and a link prompt. Hold 2 seconds.</td></tr></tbody></table></div>
+  <a class="back" href="#top">Back to all scripts ↑</a>
+</div></section><div class="page-break"></div>
+<footer class="footer">
+  <div class="footer-name">Rana Elhawary</div>
+  <div class="footer-sub">Content and communications lead · Cairo, Egypt</div>
+  <div class="footer-links">
+    <a class="footer-link" href="https://ranawrites.github.io/portfolio/">Full portfolio</a>
+    <a class="footer-link" href="mailto:rana.elhawary@gmail.com">Email</a>
+    <a class="footer-link" href="https://www.linkedin.com/in/ranaelhawary" target="_blank">LinkedIn</a>
+  </div>
+</footer>
+</body>
+</html>
